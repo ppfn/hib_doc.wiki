@@ -19,7 +19,7 @@ save=test.inp
 will print out a sample input file called  `Test.inp` , which you can then examine.
 
 
-Basis Routines
+## Basis Routines
 
 1. A<sup>1</sup>&Sigma; molecule and a spherical atom
     Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
