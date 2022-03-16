@@ -21,15 +21,15 @@ will print out a sample input file called  `Test.inp` , which you can then exami
 
 ## Basis Routines
 
-1. [A<sup>1</sup>&Sigma; molecule and a spherical atom](ba1sg)\
+### 1. [A<sup>1</sup>&Sigma; molecule and a spherical atom](ba1sg)
 Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
 
 
-2. [A<sup>2</sup>&Sigma; molecule and a spherical Atom](ba2sg)\
+### 2. [A<sup>2</sup>&Sigma; molecule and a spherical Atom](ba2sg)
 Ref:  M. H. Alexander, J. Chem. Phys.  76 , 3637 (1982).
 
 
-3. [A<sup>2</sup>&Pi; molecule and a spherical atom](ba2pi)\
+### 3. [A<sup>2</sup>&Pi; molecule and a spherical atom](ba2pi)
 Ref:  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
 M. H. Alexander, Chem. Phys.  92 , 337 (1985);\
 G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986).
