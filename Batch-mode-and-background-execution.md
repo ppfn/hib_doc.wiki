@@ -1,5 +1,3 @@
-# Batch Mode and Background Execution
-
 To run the Hibridon package in batch mode, set up a run stream with BATCH as the first line.
 This supresses the input line query Hibridon.
 
