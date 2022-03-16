@@ -41,87 +41,46 @@ Ref: D. G. Sauder, D. Patel-Misra, and P. J. Dagdigian, J. Chem. Phys.  91 , 531
 [](ba2del.html) [](rightarrowsmall.gif)
 
 ### [5. A<sup>2</sup>&Delta; molecule and a spherical atom](ba2del)
-Ref.  B. Nizamov, P. J. Dagdigian, Y.-R. Tzeng, and M. H. Alexander, J. Chem. Phys.  115 , 800 (2001).
+Ref:  B. Nizamov, P. J. Dagdigian, Y.-R. Tzeng, and M. H. Alexander, J. Chem. Phys.  115 , 800 (2001).
 
 
 ### [6. Collisional mixing of  <sup>2</sup>&Pi;  and  <sup>2</sup>&Sigma;  states of a diatomic molecule induced by a spherical atom](basgpi)
-Ref.  M. H. Alexander and G. C. Corey, J. Chem. Phys.  84 , 100 (1986);\
+Ref:  M. H. Alexander and G. C. Corey, J. Chem. Phys.  84 , 100 (1986);\
 H.-J. Werner, B. Follmeg, M. H. Alexander, and D. Lemoine,  ibid.   91 , 5425 (1989).
 
 
-### [7. Collisions of a molecule in a  <sup>1</sup>&Pi;, <sup>2</sup>&Pi;, or <sup>3</sup>&Pi; state with a spherical atom](Bali)
-Ref.  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
+### [7. Collisions of a molecule in a  <sup>1</sup>&Pi;, <sup>2</sup>&Pi;, or <sup>3</sup>&Pi; state with a spherical atom](bapi)
+Ref:  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
 M. H. Alexander, Chem. Phys.  92 , 337 (1985);\
 G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986);\
 D. Lemoine, G. C. Corey, M. H. Alexander, and J. Derouard, Chem. Phys.  118 , 357 (1987).
 
 
-------------------------------
+### [8. A singlet symmetric top molecule and a spherical atom](bastp)
+Ref:  S. Green, J. Chem. Phys.  64 , 3463 (1976);  67 , 816 (1979).
 
 
-[](bastp.html) [](rightarrowsmall.gif)
-
-8. A Singlet Symmetric Top Molecule and a Spherical Atom
-
-
-Ref.  S. Green, J. Chem. Phys.  64 , 3463 (1976);  67 , 816 (1979).
-
-
-------------------------------
-
-
-[](baastp.html) [](rightarrowsmall.gif)
-
-9. A Singlet Asymmetric top and a Spherical Atom
-
-
-Ref.  B. J. Garrison  et al. , J. Chem. Phys.  65 , 2193 (1976);
-
+### [9. A singlet asymmetric top and a spherical atom](baastp)
+Ref:  B. J. Garrison  et al. , J. Chem. Phys.  65 , 2193 (1976);\
 S. Green, J. Chem. Phys.  64 , 3463 (1976);  67 , 816 (1979).
 
 
-------------------------------
-
-
-[](ba13p.html) [](rightarrowsmall.gif)
-
-
-:. An Atom in a  1  P  and/or  3  P  state and a Spherical Atom
-
-
-Ref.  B. Pouilly, T. Orlikowski, and M. H. Alexander, J. Phys. B  18 , 1953 (1985);
-
-B. Pouilly and M. H. Alexander, J. Chem. Phys.  86 , 4790 (1987);
-
+### [10. An atom in a  <sup>1</sup>P and/or  <sup>3</sup>P state and a spherical atom](ba13p)
+Ref:  B. Pouilly, T. Orlikowski, and M. H. Alexander, J. Phys. B  18 , 1953 (1985);\
+B. Pouilly and M. H. Alexander, J. Chem. Phys.  86 , 4790 (1987);\
 B. Pouilly, J.-M. Robbe, and M. H. Alexander,  ibid.   91 , 1658 (1989).
-
-
-------------------------------
 
 
 [](ba2mol.html) [](rightarrowsmall.gif)
 
-;. Two  1  ![](sigma12.gif)  Diatomics
-
-
-Ref.  S. Green, J. Chem. Phys.  62 , 2271 (1975);
-
-A. E. DePristo and M. H. Alexander,   ibid.   66 , 1334 (1977);
-
+### [11. Two  <sup>1</sup>&Sigma; diatomics](ba2mol)
+Ref.  S. Green, J. Chem. Phys.  62 , 2271 (1975);\
+A. E. DePristo and M. H. Alexander,   ibid.   66 , 1334 (1977);\
 M. H. Alexander,   ibid.   73 , 5135 (1980).
 
 
-------------------------------
-
-
-[](bastpln.html) [](rightarrowsmall.gif)
-
-<. A Symmetric top and a Linear Molecule
-
-
-Ref.  C. Rist, M. H. Alexander, and
-
-P. Valiron, J. Chem. Phys.  98 , 4662 (1993).
+### [12. A symmetric top and a linear molecule](bastpln)
+Ref.  C. Rist, M. H. Alexander, and P. Valiron, J. Chem. Phys.  98 , 4662 (1993).
 
 
 ------------------------------
