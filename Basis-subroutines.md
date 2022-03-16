@@ -21,39 +21,32 @@ will print out a sample input file called  `Test.inp` , which you can then exami
 
 ## Basis Routines
 
-### 1. [A<sup>1</sup>&Sigma; molecule and a spherical atom](ba1sg)
+### [1. A<sup>1</sup>&Sigma; molecule and a spherical atom](ba1sg)
 Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
 
 
-### 2. [A<sup>2</sup>&Sigma; molecule and a spherical Atom](ba2sg)
+### [2. A<sup>2</sup>&Sigma; molecule and a spherical Atom](ba2sg)
 Ref:  M. H. Alexander, J. Chem. Phys.  76 , 3637 (1982).
 
 
-### 3. [A<sup>2</sup>&Pi; molecule and a spherical atom](ba2pi)
+### [3. A<sup>2</sup>&Pi; molecule and a spherical atom](ba2pi)
 Ref:  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
 M. H. Alexander, Chem. Phys.  92 , 337 (1985);\
 G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986).
 
 
-4. [A<sup>1</sup>&Delta; molecule and a spherical atom](ba1del)\
+### [4. A<sup>1</sup>&Delta; molecule and a spherical atom](ba1del)
 Ref: D. G. Sauder, D. Patel-Misra, and P. J. Dagdigian, J. Chem. Phys.  91 , 5316 (1989).
 
 [](ba2del.html) [](rightarrowsmall.gif)
 
-5. A  2  ![](deltasmall.gif)  molecule and a spherical atom
-
-
-Ref.  B. Nizamov, P. J. Dagdigian, Y.-R. Tzeng, and M. H. Alexander,
-
-J. Chem. Phys.  115 , 800 (2001).
-
-
-------------------------------
+### [5. A<sup>2</sup>&Delta; molecule and a spherical atom](ba2del)
+Ref.  B. Nizamov, P. J. Dagdigian, Y.-R. Tzeng, and M. H. Alexander, J. Chem. Phys.  115 , 800 (2001).
 
 
 [](basgpi.html) [](rightarrowsmall.gif)
 
-6. Collisional Mixing of  2  ![](pismall.gif)  and  2  ![](sigma12.gif)  States of a Diatomic Molecule induced by a Spherical Atom
+### [6. Collisional Mixing of  2  ![](pismall.gif)  and  2  ![](sigma12.gif)  States of a Diatomic Molecule induced by a Spherical Atom
 
 
 Ref.  M. H. Alexander and G. C. Corey, J. Chem. Phys.  84 , 100 (1986);
