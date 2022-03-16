@@ -74,70 +74,28 @@ B. Pouilly, J.-M. Robbe, and M. H. Alexander,  ibid.   91 , 1658 (1989).
 [](ba2mol.html) [](rightarrowsmall.gif)
 
 ### [11. Two  <sup>1</sup>&Sigma; diatomics](ba2mol)
-Ref.  S. Green, J. Chem. Phys.  62 , 2271 (1975);\
+Ref:  S. Green, J. Chem. Phys.  62 , 2271 (1975);\
 A. E. DePristo and M. H. Alexander,   ibid.   66 , 1334 (1977);\
 M. H. Alexander,   ibid.   73 , 5135 (1980).
 
 
 ### [12. A symmetric top and a linear molecule](bastpln)
-Ref.  C. Rist, M. H. Alexander, and P. Valiron, J. Chem. Phys.  98 , 4662 (1993).
-
-
-------------------------------
-
+Ref:  C. Rist, M. H. Alexander, and P. Valiron, J. Chem. Phys.  98 , 4662 (1993).
 
 [](ba22p.html) [](rightarrowsmall.gif)
 
-=. Collisions of an atom in a  2  P  state and an atom in a  2  S  electronic state
+### [13. Collisions of an atom in a  <sup>2</sup>P state and an atom in a <sup>2</sup>S electronic state](ba22p)
+Ref:  M. H. Alexander, B. Pouilly, and T. Duhoo, J. Chem. Phys.  99 , 1752 (1993).
 
 
-Ref.  M. H. Alexander, B. Pouilly, and T. Duhoo, J. Chem. Phys.  99 , 1752 (1993).
+### [14. An atom in a  <sup>2</sup>P electronic state and a homonuclear diatomic](bah2p)
+Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
-------------------------------
+### [15. An atom in a <sup>3</sup>P electronic state and a homonuclear diatomic](bah3p)
+Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
-[](bah2p.html) [](rightarrowsmall.gif)
+### 99. User-defined basis routine
 
->. An atom in a  2  P  electronic state and a Homonuclear Diatomic
-
-
-Ref.  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101 ,
-
-1939 (1994).
-
-
-------------------------------
-
-
-[](bah3p.html) [](rightarrowsmall.gif)
-
-?. An atom in a  3  P  electronic state and a Homonuclear Diatomic
-
-
-Ref.  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101 ,
-
-1939 (1994).
-
-
-------------------------------
-
-
-1.
-
-Setting the parameter  BASISTYPE  = 99 allows the user to define his own
-
-basis routine, in addition to the fifteen types enumerated above.  For an example see the
-
-file  hib41/src/pot/pot_ch3i.f
-
-
-------------------------------
-
-
-Go to:
-
-
-[Systems](system.html)   |  [Potentials](potlist.html)
-
-|  [SYSDAT](sysdat.html)   |  [Hibridon Help](hibhelp.html)
+Setting the parameter `BASISTYPE = 99` allows the user to define his own basis routine, in addition to the fifteen types enumerated above.  For an example see the file `tests/ch3i/pot_ch3i.F90`
