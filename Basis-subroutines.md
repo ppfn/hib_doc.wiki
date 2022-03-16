@@ -21,48 +21,22 @@ will print out a sample input file called  `Test.inp` , which you can then exami
 
 ## Basis Routines
 
-1. A<sup>1</sup>&Sigma; molecule and a spherical atom
-    Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
+1. [A<sup>1</sup>&Sigma; molecule and a spherical atom](ba1sg)\
+Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
 
 
-[](ba2sg.html) [](rightarrowsmall.gif)
-
-2. A  2  ![](sigma12.gif)  Molecule and a Spherical Atom
-
-
-Ref.  M. H. Alexander, J. Chem. Phys.  76 , 3637 (1982).
+2. [A<sup>2</sup>&Sigma; molecule and a spherical Atom](ba2sg)\
+Ref:  M. H. Alexander, J. Chem. Phys.  76 , 3637 (1982).
 
 
-------------------------------
-
-
-[](ba2pi.html) [](rightarrowsmall.gif)
-
-3.
-
-A  2  ![](pismall.gif)  Molecule and a Spherical Atom
-
-
-Ref.  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);
-
-M. H. Alexander, Chem. Phys.  92 , 337 (1985);
-
+3. [A<sup>2</sup>&Pi; molecule and a spherical atom](ba2pi)\
+Ref:  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
+M. H. Alexander, Chem. Phys.  92 , 337 (1985);\
 G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986).
 
 
-------------------------------
-
-
-[](ba1del.html) [](rightarrowsmall.gif)
-
-4. A  1  ![](deltasmall.gif)  molecule and a spherical atom
-
-
-Ref. D. G. Sauder, D. Patel-Misra, and P. J. Dagdigian, J. Chem. Phys.  91 , 5316 (1989).
-
-
-------------------------------
-
+4. [A<sup>1</sup>&Delta; molecule and a spherical atom](ba1del)\
+Ref: D. G. Sauder, D. Patel-Misra, and P. J. Dagdigian, J. Chem. Phys.  91 , 5316 (1989).
 
 [](ba2del.html) [](rightarrowsmall.gif)
 
