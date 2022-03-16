@@ -44,30 +44,15 @@ Ref: D. G. Sauder, D. Patel-Misra, and P. J. Dagdigian, J. Chem. Phys.  91 , 531
 Ref.  B. Nizamov, P. J. Dagdigian, Y.-R. Tzeng, and M. H. Alexander, J. Chem. Phys.  115 , 800 (2001).
 
 
-[](basgpi.html) [](rightarrowsmall.gif)
-
-### [6. Collisional Mixing of  2  ![](pismall.gif)  and  2  ![](sigma12.gif)  States of a Diatomic Molecule induced by a Spherical Atom
-
-
-Ref.  M. H. Alexander and G. C. Corey, J. Chem. Phys.  84 , 100 (1986);
-
+### [6. Collisional mixing of  <sup>2</sup>&Pi;  and  <sup>2</sup>&Sigma;  states of a diatomic molecule induced by a spherical atom](basgpi)
+Ref.  M. H. Alexander and G. C. Corey, J. Chem. Phys.  84 , 100 (1986);\
 H.-J. Werner, B. Follmeg, M. H. Alexander, and D. Lemoine,  ibid.   91 , 5425 (1989).
 
 
-------------------------------
-
-
-[](bapi.html) [](rightarrowsmall.gif)
-
-7. Collisions of a Molecule in a  1  ![](pismall.gif) ,  2  ![](pismall.gif) , or  3  ![](pismall.gif)  State with a Spherical Atom
-
-
-Ref.  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);
-
-M. H. Alexander, Chem. Phys.  92 , 337 (1985);
-
-G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986);
-
+### [7. Collisions of a molecule in a  <sup>1</sup>&Pi;, <sup>2</sup>&Pi;, or <sup>3</sup>&Pi; state with a spherical atom](Bali)
+Ref.  M. H. Alexander, J. Chem. Phys.  76 , 5974 (1982);\
+M. H. Alexander, Chem. Phys.  92 , 337 (1985);\
+G. C. Corey and M. H. Alexander, J. Chem. Phys.  85 , 5652 (1986);\
 D. Lemoine, G. C. Corey, M. H. Alexander, and J. Derouard, Chem. Phys.  118 , 357 (1987).
 
 
