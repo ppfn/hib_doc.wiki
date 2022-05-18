@@ -4,7 +4,7 @@
 ------------------------------
 
 
-BASISTYPE = 1 &#160
+BASISTYPE = 1
 
 System subroutine:  sy1sg
 
