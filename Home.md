@@ -1,5 +1,5 @@
 1. [What is Hibridon?](#What-is-Hibridon?)
-2. [How do I get the Hibridon source code?](#How do I get the Hibridon source code?)
+2. [How do I get the Hibridon source code?](#How-do-I-get-the-Hibridon-source-code?)
 
 ## What is Hibridon?
 
