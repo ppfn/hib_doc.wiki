@@ -1,1 +1,1 @@
-[Return to the Wiki homepage](home.md)
+[Return to the Wiki homepage](Home.md)
