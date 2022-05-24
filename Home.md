@@ -40,7 +40,7 @@ Execution of the Hibridon package is controlled by the Hibridon driver.
 - At present Hibridon can treat a number of different types of collision [systems](systems). This is made possible by the presence of multiple system specific subroutines:
   - [BASIS](Basis-subroutines) subroutines which define the Hamiltonian matrix
   - [SYSDAT](sysdat) subroutines which control the input of system specific data
-  - System specific [POT](pot) subroutines which determine the distance dependence of the potential matrix [V(R)](closecoupled).
+  - System specific [POT](pot) subroutines which determine the distance dependence of the potential matrix [V(R)](Close-coupled-equations).
 
 ## How do I use it?
 A number of [examples](examples) are available to help you learn how to use the Hibridon package.
