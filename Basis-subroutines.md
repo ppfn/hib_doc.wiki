@@ -1,6 +1,6 @@
-For each of the twelve collision [systems](system.html) that can currently be treated by the Hibridon package, the channel list, channel energies, and coupling matrix elements of the potential are determined by an appropriate BASIS subroutine. This is done before the propagation is initiated. A specific description of these particular BASIS subroutines can be obtained by clicking the button for the following cases:
+For each of the twelve collision [systems](systems) that can currently be treated by the Hibridon package, the channel list, channel energies, and coupling matrix elements of the potential are determined by an appropriate BASIS subroutine. This is done before the propagation is initiated. A specific description of these particular BASIS subroutines can be obtained by clicking the button for the following cases:
 
-The appropriate BASIS (and  [SYSDAT](sysdat.html) subroutines are selected by the input parameter `BASISTYP`, whose value is the index of the following ordered list.
+The appropriate BASIS (and [SYSDAT](sysdat) subroutines are selected by the input parameter `BASISTYP`, whose value is the index of the following ordered list.
 
 To print out the list of system dependent parameters, enter:
 ```
