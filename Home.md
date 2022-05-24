@@ -1,5 +1,5 @@
-Welcome to the hib_doc wiki!
+This is the home page Hibridon, a program package to solve the close-coupled equations which occur in the quantum treatment of inelastic atomic and molecular collisions.
 
+Gas-phase scattering, photodissociation, collisions of atoms and/or molecules with flat, and bound states of weakly-bound complexes can be treated.
 
-
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+Although this Wiki help contains some general formal material, we assume here that you have some background with the quantum theory of inelastic scattering.
