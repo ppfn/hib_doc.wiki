@@ -1,5 +1,5 @@
 >This short guide has been written to facilitate contributions to the present Wiki.\
->We encourage Hibridon users to add/modify Wiki pages, or, report any missing documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
+>We encourage Hibridon users to directly add/edit Wiki pages, or, report any missing or incorrect documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
 
 
 
