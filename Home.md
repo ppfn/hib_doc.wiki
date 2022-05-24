@@ -29,18 +29,18 @@ The Hibridon package source code and the instructions to compile it can be found
 
 Execution of the Hibridon package is controlled by the Hibridon driver.
 
-- Description of the commands to the driver can be found [here](commands)
+- Description of the commands to the driver can be found [here](Commands)
 
 - The scattering calculation is controlled by:
-  - system independent [parameters](params)
-  - system dependent [parameters](system)
-  - logical [flags](flags)
-  - input and output [files](files), and job [names](files)
+  - system independent [parameters](System independent parameters)
+  - system dependent [parameters](System independent parameters)
+  - logical [flags](Flags)
+  - input and output [files](files), and job [names](Files)
 
-- At present Hibridon can treat a number of different types of collision [systems](systems). This is made possible by the presence of multiple system specific subroutines:
+- At present Hibridon can treat a number of different types of collision [systems](Systems). This is made possible by the presence of multiple system specific subroutines:
   - [BASIS](Basis-subroutines) subroutines which define the Hamiltonian matrix
-  - [SYSDAT](sysdat) subroutines which control the input of system specific data
-  - System specific [POT](pot) subroutines which determine the distance dependence of the potential matrix [V(R)](Close-coupled-equations).
+  - [SYSDAT](SYSDAT) subroutines which control the input of system specific data
+  - System specific [POT](POT) subroutines which determine the distance dependence of the potential matrix [V(R)](Close-coupled-equations).
 
 ## How do I use it?
-A number of [examples](examples) are available to help you learn how to use the Hibridon package.
+A number of [examples](Examples) are available to help you learn how to use the Hibridon package.
