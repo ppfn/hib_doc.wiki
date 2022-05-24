@@ -16,8 +16,8 @@ The full scattering wavefunction is written as:
 
 <img src="https://user-images.githubusercontent.com/20931653/170126825-46f3739d-8a18-4215-99ce-6facca083398.png" height="30px"> (1)
 
-Each column of the F(R) matrix defines the expansion coefficients for collisions in which the collision partners start out in the particular initial state whose index is that of the selected column.
-Substitution of the expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F(R).
+Each column of the **F**(R) matrix defines the expansion coefficients for collisions in which the collision partners start out in the particular initial state whose index is that of the selected column.
+Substitution of the expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over **r** gives rise to a set of coupled ordinary differential equations for the expansion coefficients **F**(R).
 
 The general structure of these coupled second-order differential equations is expressed by the matrix equation:
 
@@ -29,7 +29,7 @@ Here **1** designates the identity matrix, R is the interparticle distance, and 
 <img src="https://user-images.githubusercontent.com/20931653/170128659-979154fa-ad5c-4bc1-9266-d240809125db.png" height="50px"> (3)
 
 
-where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and k2 and l2 designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
+where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and **k**<sup>2</sup> and **l**<sup>2</sup> designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
 
 <img src="https://user-images.githubusercontent.com/20931653/170129917-ff42ce5a-bc12-42ce-bf48-c0a80a8d4b54.png" height="50px"> (4)
 
@@ -38,12 +38,14 @@ where E is the total energy and e<sub>i</sub> is the internal energy of the i<su
 <img src="https://user-images.githubusercontent.com/20931653/170130164-27fb8436-11a0-49d4-8310-d318edd2f517.png" height="50px"> (5)
 
 
-where l<sub>i</sub> is the relative orbital angular momentum in the i<sup>th</sup> channel. In Eq. (3) the matrix V(R) is the (full, symmetric) matrix of the coupling potential.
+where l<sub>i</sub> is the relative orbital angular momentum in the i<sup>th</sup> channel. In Eq. (3) the matrix **V**(R) is the (full, symmetric) matrix of the coupling potential.
 
 Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
 
-e(R) = C(R)T V(R) C(R) .   (6)
-One obtains numerically the matrix of solutions F(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated F(R) out to a value of R which is so large that the potential V(R) is negligible, compared to the wavevectors k2, you can then match F(R) to the known [asymptotic form](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/boundary.html) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the S matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
+<img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="50px"> (6)
+
+
+One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors k2, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
 
 ### Cross sections
 
