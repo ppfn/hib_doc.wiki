@@ -45,19 +45,19 @@ Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavev
 <img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="25px"> (6)
 
 
-One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors k2, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
+One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors **k**<sup>2</sup>, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
 
 ### Cross sections
 
 Within the CC formulation, the integral cross section for a transition from an initial state i to a final state f is given by
- (7)
+ 
+<img src="https://user-images.githubusercontent.com/20931653/170131970-6c8de6ad-dfb0-4c14-b100-be503583ba0b.png" height="50px"> (7)
 
-where ki is the wavevector of the initial state and the sum runs over:
+where k<sub>I</sub> is the wavevector of the initial state and the sum runs over:
 
-all values of the total angular momentum for which the S matrix elements differ from unity.  You must ensure that the parameter [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) has been set large enough so that increasing its value will not significantly change the cross section(s) of interest
-all values of the orbital angular momentum l allowed by the triangular rule
-
-both values (p = +1 and -1) of the total parity of the scattering wavefunction. The total parity is related to the important input parameter [JLPAR](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jlpar.html).  Note that for full close-coupled determinations of either integral or differential cross sections, the calculations must be carried out for both values of [JLPAR](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jlpar.html).
+- all values of the total angular momentum for which the S matrix elements differ from unity. You must ensure that the parameter [JTOT2](JTOT) has been set large enough so that increasing its value will not significantly change the cross section(s) of interest,
+- all values of the orbital angular momentum l allowed by the triangular rule
+- both values (p = +1 and -1) of the total parity of the scattering wavefunction. The total parity is related to the important input parameter [JLPAR](JLPAR).  Note that for full close-coupled determinations of either integral or differential cross sections, the calculations must be carried out for both values of [JLPAR](JLPAR).
 
 Here, the T or transition matrix is defined as
 
