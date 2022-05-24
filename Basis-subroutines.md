@@ -96,6 +96,6 @@ Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
-### 99. User-defined basis routine
+### [99. User-defined basis routine - bausr](Basis-subroutines---bausr)
 
 Setting the parameter `BASISTYPE = 99` allows the user to define his own basis routine, in addition to the fifteen types enumerated above.  For an example see the file `tests/ch3i/pot_ch3i.F90`
