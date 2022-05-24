@@ -31,10 +31,11 @@ Navigate to the Wiki page you want to edit and then click on the "Edit" button:
 <p align="center"><img width="168" alt="Screenshot 2022-05-24 at 19 36 57" src="https://user-images.githubusercontent.com/20931653/170148861-6b09a3da-d167-468a-b277-b042f5a95286.png"></p>
 
 You can then edit the page using Markdown syntax and/or HTML tags:
-<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 47 57" src="https://user-images.githubusercontent.com/20931653/170149924-2b2b5f01-bcd4-43a6-9622-ba56de8dd586.png"></p>
+<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 51 20" src="https://user-images.githubusercontent.com/20931653/170150231-de42be58-9cfc-4f10-abfc-110bbafca1c8.png"></p>
+
 
 Before saving your modifications by clicking on the "Save Page" green button at the bottom of the editing page, you can preview the page by clicking on "Preview":
-<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 47 59" src="https://user-images.githubusercontent.com/20931653/170150024-c8a8f566-073f-4d3c-9279-235a3cb4bbae.png"></p>
+<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 51 22" src="https://user-images.githubusercontent.com/20931653/170150262-00cfdf95-cf1e-4a17-b87e-f5f2b78fa400.png"></p>
 
 
 
