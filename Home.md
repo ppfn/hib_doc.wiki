@@ -6,6 +6,7 @@
 2. [How do I get the Hibridon source code?](#how-do-I-get-the-Hibridon-source-code)
 3. [How does it work?](#how-does-it-work)
 4. [How do I use it?](#how-do-i-use-it)
+5. [I want to contribute](#i-want-to-contribute)
 
 ## What is Hibridon?
 
@@ -44,3 +45,8 @@ Execution of the Hibridon package is controlled by the Hibridon driver.
 
 ## How do I use it?
 A number of [examples](Examples) are available to help you learn how to use the Hibridon package.
+
+## I want to contribute
+Hibridon is an open-source software under the [GNU General Public Licence v3](https://www.gnu.org/licenses/gpl-3.0.html).
+Everyone is free to use, distribute, modify, and distribute modified versions of this software.
+The GitHub repository is public. We encourage contributors to submit their modifications by opening Pull Requests on this repository. Several useful guides on how to collaborate using GitHub can be found [here](https://lab.github.com).
