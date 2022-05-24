@@ -42,7 +42,7 @@ where l<sub>i</sub> is the relative orbital angular momentum in the i<sup>th</su
 
 Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
 
-<img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="25px"> (6)
+<img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="20px"> (6)
 
 
 One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors **k**<sup>2</sup>, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
@@ -59,14 +59,16 @@ where k<sub>I</sub> is the wavevector of the initial state and the sum runs over
 - all values of the orbital angular momentum l allowed by the triangular rule
 - both values (p = +1 and -1) of the total parity of the scattering wavefunction. The total parity is related to the important input parameter [JLPAR](JLPAR).  Note that for full close-coupled determinations of either integral or differential cross sections, the calculations must be carried out for both values of [JLPAR](JLPAR).
 
-Here, the T or transition matrix is defined as
+Here, the T or transition matrix is defined as:
 
-T = 1 - S,  (8)
-where 1 is the unit matrix. At large Jtot the T matrix goes to zero as the centrifugal potential becomes so large that the colliding particles are kept beyond the range of the interaction potential. This defines the range of total angular momentum for which scattering calculations need be done. The minimum and maximum values of the total angular momentum for which the calculation is done are set by the parameters [JTOT1](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) and [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html), respectively.
+<img src="https://user-images.githubusercontent.com/20931653/170132396-e65670f4-6c49-4aa0-8dcc-f2bdadd8e7eb.png" height="15px"> (8)
+
+
+where **1** is the unit matrix. At large Jtot the **T** matrix goes to zero as the centrifugal potential becomes so large that the colliding particles are kept beyond the range of the interaction potential. This defines the range of total angular momentum for which scattering calculations need be done. The minimum and maximum values of the total angular momentum for which the calculation is done are set by the parameters [JTOT1](JTOT) and [JTOT2](JTOT), respectively.
 
 See Refs. 1 and 2 for an expression for the differential cross section equivalent to Eq. (7).
 
-In general, the CC equations are block diagonal in the overall parity of the scattering wavefunction. To obtain integral and/or differential cross sections it is necessary to carry out calculations for both values of this parity (this is ensured by setting [JLPAR](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jlpar.html)=0; see the [JLPAR](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jlpar.html) frame for more information).
+In general, the CC equations are block diagonal in the overall parity of the scattering wavefunction. To obtain integral and/or differential cross sections it is necessary to carry out calculations for both values of this parity (this is ensured by setting [JLPAR](JLPAR)=0; see the [JLPAR](JLPAR) page for more information).
 
 Equation (7) can be written equivalently in terms of partial cross sections
 
