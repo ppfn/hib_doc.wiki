@@ -98,3 +98,16 @@ rather than the solution matrix itself.
    Another, powerful program package for the solution of the close coupled equations is the [MOLSCAT](http://www.giss.nasa.gov/tools/molscat/) code developed by S. Green and maintained by J. Hutson.
 
 ### References
+1. A. Arthurs and A. Dalgarno, Proc. Roy. Soc. (London Ser.) **A256**, 540 (1960). 
+2. W. A. Lester, Jr., Meth. Comput. Phys. **10**, 211 (1971). 
+3. D. Secrest, in Atom-Molecule Collision Theory: A Guide for the Experimentalist, edited by R. B. Bernstein (Plenum, New York, l979) p. 265. 
+4. M. H. Alexander, J. Chem. Phys. **95**, 8931 (1991); **96**, 6672 (1992). 
+5. D. E. Manolopoulos and M. H. Alexander, J. Chem. Phys. **97**, 2527 (1992); M. H. Alexander, C. Rist, and D. E. Manolopoulos, J. Chem. Phys. **97**, 4836 (1992). 
+6. B. R. Johnson, J. Comput. Phys. **13**, 445 (1973). 
+7. B. R. Johnson, Proceedings of the NRCC Workshop on Algorithms and Computer Codes in Atomic and Molecular Scattering Theory, edited by L. D. Thomas (Lawrence Berkeley Laboratory, CA Report LBL-9501 l979) pp. 86-92 (Vol. I) and p. 52 (Vol. II). 
+8. F. Mrugala and D. Secrest, J. Chem. Phys. **78**, 5954 (1983). 
+9. D. E. Manolopoulos, J. Chem. Phys. **85**, 6425 (1986). 
+10. R. G. Gordon, Meth. Comput. Phys. **10**, 81 (1971). 
+11. R. G. Gordon, J. Chem. Phys. 51, **14** (1969). 
+12. M. H. Alexander, J. Chem. Phys. **81**, 4510 (1984). 
+13. M. H. Alexander and D. E. Manolopoulos, J. Chem. Phys. **86**, 2044 (1987).
