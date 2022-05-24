@@ -16,3 +16,5 @@ Support for its development was provided by grants (to MHA) from the U. S. Natio
 
 
 ## How do I get the Hibridon source code?
+
+The Hibridon package source code and the instructions to compile it can be found on the [Hibridon GitHub repository](https://github.com/hibridon/hibridon) homepage.
