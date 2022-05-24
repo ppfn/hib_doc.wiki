@@ -4,7 +4,7 @@
 4. [Methods](#methods)
 5. [References](#references)
 
-### Introduction
+## Introduction
 
 The close coupled (CC) equations arise whenever one describes the scattering of systems with internal degrees of freedom.
 These equations were introduced into the field of molecular collisions in 1960 by Arthurs and Dalgarno.[1,2]
@@ -47,7 +47,7 @@ Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavev
 
 One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors **k**<sup>2</sup>, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
 
-### Cross sections
+## Cross sections
 
 Within the CC formulation, the integral cross section for a transition from an initial state i to a final state f is given by
  
@@ -87,11 +87,11 @@ in terms of a transition probability which depends on the impact parameter b. Th
 <img src="https://user-images.githubusercontent.com/20931653/170133476-e2f357a8-1eb4-4201-aee1-47e65694e15d.png" height="25px"> (12)
 
 
-### Wavefunction and Fluxes
+## Wavefunction and Fluxes
 
 In addition to the determination of cross sections, which depend on the asymptotic form of the expansion coefficients **F**(R) in Eq. (1), the Hibridon code allows you determine the R dependence of these coefficients. In addition, one can also determine the flux associated with the scattering and photodissociation wavefunctions, which is a more meaningful physical quantity. For a further discussion see Ref. 4 and 5.)
 
-### Methods
+## Methods
 
 The determination of differential and/or integral cross sections involves three steps:
 The development of subroutines to calculate the potential matrix V(R) for a particular collision system.
@@ -115,7 +115,7 @@ rather than the solution matrix itself.
 
    Another, powerful program package for the solution of the close coupled equations is the [MOLSCAT](http://www.giss.nasa.gov/tools/molscat/) code developed by S. Green and maintained by J. Hutson.
 
-### References
+## References
 1. A. Arthurs and A. Dalgarno, Proc. Roy. Soc. (London Ser.) **A256**, 540 (1960). 
 2. W. A. Lester, Jr., Meth. Comput. Phys. **10**, 211 (1971). 
 3. D. Secrest, in Atom-Molecule Collision Theory: A Guide for the Experimentalist, edited by R. B. Bernstein (Plenum, New York, l979) p. 265. 
