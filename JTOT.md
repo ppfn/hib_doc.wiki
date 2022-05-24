@@ -1,6 +1,6 @@
-1. [`JTOT1`]()
-2.
-3.
+1. [`JTOT1`](#jtot1)
+2. [`JTOT2`](#jtot2)
+3. [`JTOTD`](#jtotd)
 
 
 ## `JTOT1`
