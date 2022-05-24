@@ -6,14 +6,14 @@ We encourage Hibridon users to add/modify Wiki pages, or, report any missing doc
 
 
 1. [How do I create a page?](#how-do-i-create-a-page)
-2. How do I edit a page?
-3. How do I insert a new line?
-4. How do I create a link?
-5. How do I rename a page?
-6. How can I add pictures to pages?
-7. How can I write equations?
-8. Are there any tools to make editing easier/faster?
-9. How can I update the sidebar menu?
+2. [How do I edit a page?](#how-do-i-edit-a-page)
+3. [How do I insert a new line?](#how-do-i-insert-a-new-line)
+4. [How do I create a link?](#how-do-i-create-a-link)
+5. [How do I rename a page?](#how-do-i-rename-a-page)
+6. [How can I add pictures to pages?](#how-can-i-add-pictures-to-pages)
+7. [How can I write equations?](#how-can-i-write-equations)
+8. [Are there any tools to make editing easier/faster?](#are-there-any-tools-to-make-editing-easierfaster)
+9. [How can I update the sidebar menu?](#how-can-i-update-the-sidebar-menu)
 
 ## How do I create a page?
 
