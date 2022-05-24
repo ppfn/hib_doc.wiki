@@ -16,9 +16,8 @@ The full scattering wavefunction is written as:
 
 <img src="https://user-images.githubusercontent.com/20931653/170126825-46f3739d-8a18-4215-99ce-6facca083398.png" height="24pt">
 
-(R, r) =  F (R) x (r)  (1)
 Each column of the F(R) matrix defines the expansion coefficients for collisions in which the collision partners start out in the particular initial state whose index is that of the selected column.
-Substitution of the expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F (R).
+Substitution of the expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F(R).
 
 The general structure of these coupled second-order differential equations is expressed by the matrix equation
 
