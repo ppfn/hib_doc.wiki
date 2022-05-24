@@ -1,4 +1,4 @@
-###   Basis Subroutine and System Specific Parameters: Collisions between a  1 Sigma Molecule and a Spherical Atom
+### Collisions between a  1 Sigma Molecule and a Spherical Atom
 
 
 ------------------------------
