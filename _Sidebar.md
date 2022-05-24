@@ -1,6 +1,10 @@
   * [Home](./Home)
   * [Basis subroutines](./Basis-subroutines)
+    * [ba1del](./Basis-subroutines---ba1del)
     * [ba1sg](./Basis-subroutines---ba1sg)
+    * [ba2del](./Basis-subroutines---ba2del)
+    * [ba2pi](./Basis-subroutines---ba2pi)
+    * [ba2sg](./Basis-subroutines---ba2sg)
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
 
 
