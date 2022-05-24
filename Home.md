@@ -1,4 +1,8 @@
-This is the home page Hibridon, a program package to solve the close-coupled equations which occur in the quantum treatment of inelastic atomic and molecular collisions.
+1. [What is Hibridon?](#What-is-Hibridon?)
+
+## What is Hibridon?
+
+Hibridon is a program package to solve the close-coupled equations which occur in the quantum treatment of inelastic atomic and molecular collisions.
 
 Gas-phase scattering, photodissociation, collisions of atoms and/or molecules with flat, and bound states of weakly-bound complexes can be treated.
 
