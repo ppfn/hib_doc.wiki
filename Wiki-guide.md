@@ -10,10 +10,10 @@ We encourage Hibridon users to add/modify Wiki pages, or, report any missing doc
 3. How do I insert a new line?
 4. How do I create a link?
 5. How do I rename a page?
-6. 
-7. 
-8. 
-
+6. How can I add pictures to pages?
+7. How can I write equations?
+8. Are there any tools to make editing easier/faster?
+9. How can I update the sidebar menu?
 
 ## How do I create a page?
 
@@ -25,14 +25,10 @@ We encourage Hibridon users to add/modify Wiki pages, or, report any missing doc
 
 ## How do I rename a page?
 
-## How do I delete a page?
-
 ## How can I add pictures to pages?
 
-## How can I Write equations?
+## How can I write equations?
 
 ## Are there any tools to make editing easier/faster?
 
-## Update the sidebar
-
-## Edit pages locally (Expert) 
+## How can I update the sidebar menu?
