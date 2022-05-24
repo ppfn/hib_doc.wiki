@@ -1,3 +1,6 @@
+
+<img src="https://user-images.githubusercontent.com/20931653/170122309-44461ee5-9a38-44cb-8b9c-d8eb7faf86d5.png" width="500px">
+
 1. [What is Hibridon?](#what-is-Hibridon)
 2. [How do I get the Hibridon source code?](#how-do-I-get-the-Hibridon-source-code)
 3. [How does it work?](#how-does-it-work)
