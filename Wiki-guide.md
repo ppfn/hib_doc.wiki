@@ -2,13 +2,26 @@ This short guide has been written to facilitate contributions to the present Wik
 
 We encourage Hibridon users to add/modify Wiki pages, or, report any missing documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
 
+***
+
+
+1. [How do I create a page?](#how-do-i-create-a-page)
+2. How do I edit a page?
+3. How do I insert a new line?
+4. How do I create a link?
+5. How do I rename a page?
+6. 
+7. 
+8. 
+
+
 ## How do I create a page?
 
 ## How do I edit a page?
 
-## How do I create a link?
-
 ## How do I insert a new line?
+
+## How do I create a link?
 
 ## How do I rename a page?
 
