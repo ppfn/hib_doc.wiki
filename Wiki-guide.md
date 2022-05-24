@@ -20,7 +20,7 @@ To create a new page, just click on the "New Page" green button:
 <p align="center"><img width="168" alt="Screenshot 2022-05-24 at 19 36 57" src="https://user-images.githubusercontent.com/20931653/170148861-6b09a3da-d167-468a-b277-b042f5a95286.png"></p>
 
 You can then choose a title for this new page:
-<p align="center"><img width="600" alt="Screenshot 2022-05-24 at 19 38 19" src="https://user-images.githubusercontent.com/20931653/170148998-2946996a-1718-460f-af41-d805f45ccd51.png"></p>
+<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 38 19" src="https://user-images.githubusercontent.com/20931653/170148998-2946996a-1718-460f-af41-d805f45ccd51.png"></p>
 
 
 ℹ️ Try to choose something short but meaningful as the title of the page is used to create the associated markdown file that can then be referred to by [creating a link](#how-do-i-create-a-link).
@@ -31,10 +31,10 @@ Navigate to the Wiki page you want to edit and then click on the "Edit" button:
 <p align="center"><img width="168" alt="Screenshot 2022-05-24 at 19 36 57" src="https://user-images.githubusercontent.com/20931653/170148861-6b09a3da-d167-468a-b277-b042f5a95286.png"></p>
 
 You can then edit the page using Markdown syntax and/or HTML tags:
-<p align="center"><img width="600" alt="Screenshot 2022-05-24 at 19 47 57" src="https://user-images.githubusercontent.com/20931653/170149924-2b2b5f01-bcd4-43a6-9622-ba56de8dd586.png"></p>
+<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 47 57" src="https://user-images.githubusercontent.com/20931653/170149924-2b2b5f01-bcd4-43a6-9622-ba56de8dd586.png"></p>
 
 Before saving your modifications by clicking on the "Save Page" green button at the bottom of the editing page, you can preview the page by clicking on "Preview":
-<p align="center"><img width="705" alt="Screenshot 2022-05-24 at 19 47 59" src="https://user-images.githubusercontent.com/20931653/170150024-c8a8f566-073f-4d3c-9279-235a3cb4bbae.png"></p>
+<p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 47 59" src="https://user-images.githubusercontent.com/20931653/170150024-c8a8f566-073f-4d3c-9279-235a3cb4bbae.png"></p>
 
 
 
