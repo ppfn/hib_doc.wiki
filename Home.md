@@ -1,5 +1,6 @@
 1. [What is Hibridon?](#what-is-Hibridon)
 2. [How do I get the Hibridon source code?](#how-do-I-get-the-Hibridon-source-code)
+3. [How does it work?](#how-does-it-work)
 
 ## What is Hibridon?
 
@@ -17,4 +18,21 @@ Support for its development was provided by grants (to MHA) from the U. S. Natio
 
 ## How do I get the Hibridon source code?
 
-The Hibridon package source code and the instructions to compile it can be found on the [Hibridon GitHub repository](https://github.com/hibridon/hibridon) homepage.
+The Hibridon package source code and the instructions to compile it can be found on the homepage of the [Hibridon GitHub repository](https://github.com/hibridon/hibridon).
+
+## How does it work?
+
+Execution of the Hibridon package is controlled by the Hibridon driver.
+
+- Description of the commands to the driver can be found [here](commands)
+
+- The scattering calculation is controlled by:
+  - [system independent parameters](params)
+  - [system dependent parameters](system)
+  - logical [flags](flags)
+  - input and output [files](files), and job [names](files)
+
+- At present Hibridon can treat a number of different types of collision [systems](systems). This is made possible by the presence of multiple system specific subroutines:
+  - [BASIS](Basis-subroutines) subroutines which define the Hamiltonian matrix
+  - [SYSDAT](sysdat) subroutines which control the input of system specific data
+  - System specific [POT](pot) subroutines which determine the distance dependence of the potential matrix [V(R)](closecoupled).
