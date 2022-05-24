@@ -80,11 +80,11 @@ where the partial cross sections, which can be calculated with the command [PART
 
 In a semiclassical formulation, the integral cross section is written as
 
-<img> src="https://user-images.githubusercontent.com/20931653/170133327-e3a6f6e4-f199-4dfb-b064-e99aca37323a.png" height="60px"> (11)
+<img src="https://user-images.githubusercontent.com/20931653/170133327-e3a6f6e4-f199-4dfb-b064-e99aca37323a.png" height="60px"> (11)
 
 in terms of a transition probability which depends on the impact parameter b. The partial cross section is thus equivalent to this semi-classical transition probability, as follows:
 
-<img src="https://user-images.githubusercontent.com/20931653/170133476-e2f357a8-1eb4-4201-aee1-47e65694e15d.png" height="25px">
+<img src="https://user-images.githubusercontent.com/20931653/170133476-e2f357a8-1eb4-4201-aee1-47e65694e15d.png" height="25px"> (12)
 
 
 ### Wavefunction and Fluxes
@@ -107,9 +107,10 @@ In solution-following methods the solution is approximated while the potential i
 
    No one method is superior at all values of the internuclear separation. Rather, it is best to combine a solution-following method at short-range (R small), where most intermolecular potentials vary rapidly, with a potential-following method at longer range, where the potential varies more slowly but where for many problems the solution can be highly oscillatory. This combination of two methods is called a hybrid integrator.
 
-   This Hibridon Wiki describes a particular hybrid integrator - the Hibridon program package.The solution following method used at short range is based on the log-derivative propagator of Johnson,[6-8] as modified recently by Manolopoulos.[9] This propagator is designated LOGD. The potential-following method used at long-range is based on the linear-reference potential of Gordon,[10,11] as modified recently by Alexander and Manolopoulos.[12,13] This propagtor is designated AIRY. The HibridonTM code combines these two fast algorithms (LOGD and AIRY). Both are fast and exceptionally stable. To a large degree the numerical stability is obtained by propagation of the logarithmic derivative of the solution matrix F(R), namely
+   The Hibridon program package uses a particular hybrid integrator. The solution following method used at short range is based on the log-derivative propagator of Johnson,[6-8] as modified recently by Manolopoulos.[9] This propagator is designated LOGD. The potential-following method used at long-range is based on the linear-reference potential of Gordon,[10,11] as modified recently by Alexander and Manolopoulos.[12,13] This propagtor is designated AIRY. The Hibridon code combines these two fast algorithms (LOGD and AIRY). Both are fast and exceptionally stable. To a large degree the numerical stability is obtained by propagation of the logarithmic derivative of the solution matrix **F**(R), namely
 
-Y(R) = F´(R)F(R)-1 .
+<img src="https://user-images.githubusercontent.com/20931653/170139815-781c5702-8cf0-46ce-87c2-5f86f7948cbd.png" height="25px"> (13)
+
 rather than the solution matrix itself.
 
    Another, powerful program package for the solution of the close coupled equations is the [MOLSCAT](http://www.giss.nasa.gov/tools/molscat/) code developed by S. Green and maintained by J. Hutson.
