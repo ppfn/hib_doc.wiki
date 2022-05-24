@@ -1,5 +1,5 @@
 ## `JTOT1`
-`JTOT1` is the initial value of the total angular momentum in a [CC](Close coupled equation)calculation. For collisions involving a molecule with half- integer spin (flag [FLAGHF](FLAGHF) then the true total angular momentum is equal to Jtot+1/2. For collisions of a molecule with an uncorrugated surface, you should set JTOT1 = 0.
+`JTOT1` is the initial value of the total angular momentum in a [CC](Close-coupled-equations)calculation. For collisions involving a molecule with half- integer spin (flag [FLAGHF](FLAGHF) then the true total angular momentum is equal to Jtot+1/2. For collisions of a molecule with an uncorrugated surface, you should set JTOT1 = 0.
 
 ## `JTOT2`
 
