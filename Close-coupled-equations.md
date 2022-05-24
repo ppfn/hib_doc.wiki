@@ -100,8 +100,8 @@ The subsequent calculation of differential and/or integral cross sections for th
 The major part of this manual is devoted to the description of a complex family of subroutines for solution of the CC equations - step 2 above.
    Historically, there have been many algorithms developed to solve these equations. These algorithms can be grouped into two categories[3]:
 
-1. Solution-following methods. In these methods you approximate the matrix of solutions **F**(R) by a power series and then solve Eq. (1) exactly. This is similar in spirit to the usual numerical techniques for solution of ordinary differential equations (Runge-Kutta, Euler, Adams-Moulton).
-2. Potential-following methods. In these methods the matrix **V**(R) is approximated by a sequence of constant or linear segments. In these local regions the approximated CC equations can be solved exactly.
+- Solution-following methods. In these methods you approximate the matrix of solutions **F**(R) by a power series and then solve Eq. (1) exactly. This is similar in spirit to the usual numerical techniques for solution of ordinary differential equations (Runge-Kutta, Euler, Adams-Moulton).
+- Potential-following methods. In these methods the matrix **V**(R) is approximated by a sequence of constant or linear segments. In these local regions the approximated CC equations can be solved exactly.
 
 In solution-following methods the solution is approximated while the potential is retained exactly. On the other hand, in potential-following methods the potential is approximated but the solution (to this approximate potential) is exact.
 
