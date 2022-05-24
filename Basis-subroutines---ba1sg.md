@@ -32,7 +32,7 @@
 
 - line **1** :  `NVIB`, `VIBMN`, `VIBMX`\
   where `NVIB` is the number of different vibrational levels included in the channel basis, and `VIBMN` and `VIBMX` are defined above.\
-    ℹ️Obviously, `NVIB` = `VIBMX` - `VIBMN` + 1
+  ℹ️ Obviously, `NVIB` = `VIBMX` - `VIBMN` + 1
 - lines **2**, **5**, **8**,  ... :  `JMIN`, `JMAX`\
   minimum and maximum rotational quantum numbers for  each vibrational manifold
 - lines **3**, **6**, **9**,  ... :  `BROT`, `DROT`, `HROT`\
