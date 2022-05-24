@@ -21,7 +21,7 @@ will print out a sample input file called  `Test.inp` , which you can then exami
 
 ## Basis Routines
 
-### [1. A<sup>1</sup>&Sigma; molecule and a spherical atom - ba1sg](Basis-subroutines:-ba1sg)
+### [1. A<sup>1</sup>&Sigma; molecule and a spherical atom - ba1sg](Basis-subroutines: ba1sg)
 Ref:  W. A. Lester, Jr., Meth. Comput. Phys.  10 , 211 (1971).
 
 
