@@ -27,8 +27,8 @@ Execution of the Hibridon package is controlled by the Hibridon driver.
 - Description of the commands to the driver can be found [here](commands)
 
 - The scattering calculation is controlled by:
-  - [system independent parameters](params)
-  - [system dependent parameters](system)
+  - system independent [parameters](params)
+  - system dependent [parameters](system)
   - logical [flags](flags)
   - input and output [files](files), and job [names](files)
 
