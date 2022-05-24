@@ -42,7 +42,7 @@ where l<sub>i</sub> is the relative orbital angular momentum in the i<sup>th</su
 
 Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
 
-<img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="50px"> (6)
+<img src="https://user-images.githubusercontent.com/20931653/170130776-31a56947-3017-40aa-8771-440d1529d802.png" height="25px"> (6)
 
 
 One obtains numerically the matrix of solutions **F**(R) by outward propagation. You start this propagation at a value of the interparticle distance R = Rstart which lies well inside the innermost classical turning point. Once you have propagated **F**(R) out to a value of R which is so large that the potential **V**(R) is negligible, compared to the wavevectors k2, you can then match **F**(R) to the known [asymptotic form](Boundary) and obtain the S matrix. This has to be done over and over at many values of the total angular momentum Jtot. In a semiclassical description the total angular momentum corresponds to the impact parameter b. From the **S** matrix at all these values of Jtot, you can calculate differential and integral cross sections.[2,3]
