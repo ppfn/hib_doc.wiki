@@ -12,7 +12,9 @@ An excellent description of these equations and the role they play in the quantu
 
 In the close coupled treatment of both scattering and photodissociation, the scattering wavefunction is expanded in a complete set of internal states of the system, usually constructed as direct products of the internal states of one (or both) fragments, multiplied by angular functions which describe the rotation of one collision partner about the other. Let us designate these internal states as (r), where r designates the internal coordinates. Each internal state is called a channel. In the Hibridon code, the channels are labelled by two integer indices, a rotational angular momentum (contained in the array [JOUT](jout)) and an additional quantum number or index (contained in the array [INDOUT](indout)).
 
-The full scattering wavefunction is written as
+The full scattering wavefunction is written as:
+
+<img src="https://user-images.githubusercontent.com/20931653/170126825-46f3739d-8a18-4215-99ce-6facca083398.png" height="24pt">
 
 (R, r) =  F (R) x (r)  (1)
 Each column of the F(R) matrix defines the expansion coefficients for collisions in which the collision partners start out in the particular initial state whose index is that of the selected column.
