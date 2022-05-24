@@ -15,6 +15,7 @@
     * [basgpi](./Basis-subroutines---basgpi)
     * [bastp](./Basis-subroutines---bastp)
     * [bastpln](./Basis-subroutines---bastpln)
+    * [bausr](./Basis-subroutines---bausr)
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
 
 
