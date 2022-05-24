@@ -16,6 +16,18 @@
 
 ## How do I create a page?
 
+<p align="center"><img width="168" alt="Screenshot 2022-05-24 at 19 36 57" src="https://user-images.githubusercontent.com/20931653/170148861-6b09a3da-d167-468a-b277-b042f5a95286.png"></p>
+
+To create a new page, just click on the "New Page" green button.
+
+<p align="center"><img width="600" alt="Screenshot 2022-05-24 at 19 38 19" src="https://user-images.githubusercontent.com/20931653/170148998-2946996a-1718-460f-af41-d805f45ccd51.png"></p>
+
+You can then choose a title for this new page.
+Try to choose something short but meaningful.
+
+ℹ️ The title of the page is used to create the associated markdown file that can then be referred by [creating a link](#how-do-i-create-a-link).
+
+
 ## How do I edit a page?
 
 ## How do I insert a new line?
