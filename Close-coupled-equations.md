@@ -72,37 +72,42 @@ In general, the CC equations are block diagonal in the overall parity of the sca
 
 Equation (7) can be written equivalently in terms of partial cross sections
 
- (9)
-where the partial cross sections, which can be calculated with the command [PARTC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/partc.html), are defined by
+<img src="https://user-images.githubusercontent.com/20931653/170133078-1bda8982-5028-4a3b-ac5b-94d95b3e7975.png" height="50px"> (9)
 
- (10)
+where the partial cross sections, which can be calculated with the command [PARTC](PARTC), are defined by:
+ 
+<img src="https://user-images.githubusercontent.com/20931653/170132875-54de9fa0-6f1d-433d-b7db-a4a817f95c54.png" height="50px"> (10)
+
 In a semiclassical formulation, the integral cross section is written as
 
- (11)
+<img> src="https://user-images.githubusercontent.com/20931653/170133327-e3a6f6e4-f199-4dfb-b064-e99aca37323a.png" height="60px"> (11)
+
 in terms of a transition probability which depends on the impact parameter b. The partial cross section is thus equivalent to this semi-classical transition probability, as follows:
 
- (12)
+<img src="https://user-images.githubusercontent.com/20931653/170133476-e2f357a8-1eb4-4201-aee1-47e65694e15d.png" height="25px">
+
 
 ### Wavefunction and Fluxes
 
-In addition to the determination of cross sections, which depend on the asymptotic form of the expansion coefficients F (R) in Eq. (1), the HibridonTM code allows you determine the R dependence of these coefficients. In addition, one can also determine the flux associated with the scattering and photodissociation wavefunctions, which is a more meaningful physical quantity. For a further discussion see Ref. 4 and 5.)
+In addition to the determination of cross sections, which depend on the asymptotic form of the expansion coefficients **F**(R) in Eq. (1), the Hibridon code allows you determine the R dependence of these coefficients. In addition, one can also determine the flux associated with the scattering and photodissociation wavefunctions, which is a more meaningful physical quantity. For a further discussion see Ref. 4 and 5.)
 
 ### Methods
 
 The determination of differential and/or integral cross sections involves three steps:
 The development of subroutines to calculate the potential matrix V(R) for a particular collision system.
-Solution of the CC equations to obtain and store the S matrix elements, at both values of the parity index [JLPAR](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jlpar.html).
+Solution of the CC equations to obtain and store the S matrix elements, at both values of the parity index [JLPAR](JLPAR).
 The subsequent calculation of differential and/or integral cross sections for the transitions which interest you.
 The major part of this manual is devoted to the description of a complex family of subroutines for solution of the CC equations - step 2 above.
    Historically, there have been many algorithms developed to solve these equations. These algorithms can be grouped into two categories[3]:
 
-Solution-following methods. In these methods you approximate the matrix of solutions F(R) by a power series and then solve Eq. (1) exactly. This is similar in spirit to the usual numerical techniques for solution of ordinary differential equations (Runge-Kutta, Euler, Adams-Moulton).
-Potential-following methods. In these methods the matrix V(R) is approximated by a sequence of constant or linear segments. In these local regions the approximated CC equations can be solved exactly.
-   In solution-following methods the solution is approximated while the potential is retained exactly. On the other hand, in potential-following methods the potential is approximated but the solution (to this approximate potential) is exact.
+1. Solution-following methods. In these methods you approximate the matrix of solutions **F**(R) by a power series and then solve Eq. (1) exactly. This is similar in spirit to the usual numerical techniques for solution of ordinary differential equations (Runge-Kutta, Euler, Adams-Moulton).
+2. Potential-following methods. In these methods the matrix **V**(R) is approximated by a sequence of constant or linear segments. In these local regions the approximated CC equations can be solved exactly.
+
+In solution-following methods the solution is approximated while the potential is retained exactly. On the other hand, in potential-following methods the potential is approximated but the solution (to this approximate potential) is exact.
 
    No one method is superior at all values of the internuclear separation. Rather, it is best to combine a solution-following method at short-range (R small), where most intermolecular potentials vary rapidly, with a potential-following method at longer range, where the potential varies more slowly but where for many problems the solution can be highly oscillatory. This combination of two methods is called a hybrid integrator.
 
-   The [HibridonTM hypertext help](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/hibhelp.html) describes a particular hybrid integrator - the HibridonTM program package.The solution following method used at short range is based on the log-derivative propagator of Johnson,[6-8] as modified recently by Manolopoulos.[9] This propagator is designated LOGD. The potential-following method used at long-range is based on the linear-reference potential of Gordon,[10,11] as modified recently by Alexander and Manolopoulos.[12,13] This propagtor is designated AIRY. The HibridonTM code combines these two fast algorithms (LOGD and AIRY). Both are fast and exceptionally stable. To a large degree the numerical stability is obtained by propagation of the logarithmic derivative of the solution matrix F(R), namely
+   This Hibridon Wiki describes a particular hybrid integrator - the Hibridon program package.The solution following method used at short range is based on the log-derivative propagator of Johnson,[6-8] as modified recently by Manolopoulos.[9] This propagator is designated LOGD. The potential-following method used at long-range is based on the linear-reference potential of Gordon,[10,11] as modified recently by Alexander and Manolopoulos.[12,13] This propagtor is designated AIRY. The HibridonTM code combines these two fast algorithms (LOGD and AIRY). Both are fast and exceptionally stable. To a large degree the numerical stability is obtained by propagation of the logarithmic derivative of the solution matrix F(R), namely
 
 Y(R) = F´(R)F(R)-1 .
 rather than the solution matrix itself.
