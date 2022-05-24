@@ -38,8 +38,20 @@ Before saving your modifications by clicking on the "Save Page" green button at 
 <p align="center"><img width="500" alt="Screenshot 2022-05-24 at 19 51 22" src="https://user-images.githubusercontent.com/20931653/170150262-00cfdf95-cf1e-4a17-b87e-f5f2b78fa400.png"></p>
 
 
-
 ## How do I insert a new line?
+
+Two new lines in the edit mode causes a paragraph break in the final rendering:
+  Markdown code:
+  ```markdown
+  This is a 
+  
+  paragraph break
+  ```
+  Result:
+  >This is a
+  >
+  >paragraph break
+
 
 ## How do I create a link?
 
