@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Basis subroutines](./Basis-subroutines)
-    * [ba1sg](./Basis-subroutines%3A-ba1sg)
+    * [ba1sg](./Basis-subroutines---ba1sg)
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
 
 
