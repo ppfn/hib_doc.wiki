@@ -31,10 +31,13 @@ Here **1** designates the identity matrix, R is the interparticle distance, and 
 
 where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and k2 and l2 designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
 
-(k2)ii = (2 m / h2 ) (E - ei) ,   (4)
+<img src="https://user-images.githubusercontent.com/20931653/170129917-ff42ce5a-bc12-42ce-bf48-c0a80a8d4b54.png" height="50px"> (4)
+
 where E is the total energy and ei is the internal energy of the ith channel. Also, we have
 
-(l2)ii = (h2/2 mR2) li (li + 1) ,   (5)
+<img src="https://user-images.githubusercontent.com/20931653/170130164-27fb8436-11a0-49d4-8310-d318edd2f517.png" height="50px"> (5)
+
+
 where li is the relative orbital angular momentum in the ith channel. In Eq. (3) the matrix V(R) is the (full, symmetric) matrix of the coupling potential.
 
 Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
