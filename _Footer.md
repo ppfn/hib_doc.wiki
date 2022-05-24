@@ -1,2 +1,4 @@
 [Return to the Wiki homepage](Home) - [Go to Hibridon repository](https://github.com/hibridon/hibridon)
-<img src="https://user-images.githubusercontent.com/20931653/170123209-bc40be8a-c9ea-479d-862f-323c07d53aec.png" height="30px">
+<p align="center"><img src="https://user-images.githubusercontent.com/20931653/170141644-160a2101-8892-42f5-adb8-ca5270db1a93.png" height="60px"></p>
+
+
