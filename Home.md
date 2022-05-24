@@ -35,7 +35,7 @@ Execution of the Hibridon package is controlled by the Hibridon driver.
   - system independent [parameters](System independent parameters)
   - system dependent [parameters](System independent parameters)
   - logical [flags](Flags)
-  - input and output [files](files), and job [names](Files)
+  - input and output [files](Files), and job [names](Files)
 
 - At present Hibridon can treat a number of different types of collision [systems](Systems). This is made possible by the presence of multiple system specific subroutines:
   - [BASIS](Basis-subroutines) subroutines which define the Hamiltonian matrix
