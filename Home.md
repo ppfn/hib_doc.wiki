@@ -4,6 +4,7 @@
 1. [What is Hibridon?](#what-is-Hibridon)
 2. [How do I get the Hibridon source code?](#how-do-I-get-the-Hibridon-source-code)
 3. [How does it work?](#how-does-it-work)
+4. [How do I use it?](#how-do-i-use-it)
 
 ## What is Hibridon?
 
@@ -39,3 +40,6 @@ Execution of the Hibridon package is controlled by the Hibridon driver.
   - [BASIS](Basis-subroutines) subroutines which define the Hamiltonian matrix
   - [SYSDAT](sysdat) subroutines which control the input of system specific data
   - System specific [POT](pot) subroutines which determine the distance dependence of the potential matrix [V(R)](closecoupled).
+
+## How do I use it?
+A number of [examples](examples) are available to help you learn how to use the Hibridon package.
