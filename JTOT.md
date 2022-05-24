@@ -1,3 +1,8 @@
+1. [`JTOT1`]()
+2.
+3.
+
+
 ## `JTOT1`
 `JTOT1` is the initial value of the total angular momentum in a [CC](Close-coupled-equations) calculation. For collisions involving a molecule with half- integer spin (flag [`FLAGHF`](FLAGHF) then the true total angular momentum is equal to Jtot+1/2.
 
