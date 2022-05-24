@@ -14,19 +14,19 @@ In the close coupled treatment of both scattering and photodissociation, the sca
 
 The full scattering wavefunction is written as:
 
-<img src="https://user-images.githubusercontent.com/20931653/170126825-46f3739d-8a18-4215-99ce-6facca083398.png" height="20px"> (1)
+<img src="https://user-images.githubusercontent.com/20931653/170126825-46f3739d-8a18-4215-99ce-6facca083398.png" height="30px"> (1)
 
 Each column of the F(R) matrix defines the expansion coefficients for collisions in which the collision partners start out in the particular initial state whose index is that of the selected column.
 Substitution of the expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F(R).
 
 The general structure of these coupled second-order differential equations is expressed by the matrix equation:
 
-<img src="https://user-images.githubusercontent.com/20931653/170127870-e57eebf5-87be-4438-b74d-80b2eaf0d2e5.png" height="35px"> (2)
+<img src="https://user-images.githubusercontent.com/20931653/170127870-e57eebf5-87be-4438-b74d-80b2eaf0d2e5.png" height="50px"> (2)
 
 Here **1** designates the identity matrix, R is the interparticle distance, and the matrix **W**(R) is given by:
 
 
-<img src="https://user-images.githubusercontent.com/20931653/170128659-979154fa-ad5c-4bc1-9266-d240809125db.png" height="35px"> (3)
+<img src="https://user-images.githubusercontent.com/20931653/170128659-979154fa-ad5c-4bc1-9266-d240809125db.png" height="50px"> (3)
 
 
 where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and k2 and l2 designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
