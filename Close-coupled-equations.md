@@ -6,7 +6,7 @@
 
 ### Introduction
 
-The CC equations arise whenever one describes the scattering of systems with internal degrees of freedom.
+The close coupled (CC) equations arise whenever one describes the scattering of systems with internal degrees of freedom.
 These equations were introduced into the field of molecular collisions in 1960 by Arthurs and Dalgarno.[1,2]
 An excellent description of these equations and the role they play in the quantum theory of inelastic collisions is given in a review article by Secrest.[3] In this Introduction we shall assume that you have a basic familiarity with quantum scattering theory and with the CC equations.
 
