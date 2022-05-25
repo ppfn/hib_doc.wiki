@@ -14,7 +14,7 @@ We encourage Hibridon users to directly add/edit Wiki pages, or, report any miss
 
 ## How do I create a page?
 
-To create a new page, just click on the "New Page" green button:
+To create a new page, just click on the "New Page" green button locate at the top right of the page:
 <p align="center"><img width="168" alt="Screenshot 2022-05-24 at 19 36 57" src="https://user-images.githubusercontent.com/20931653/170148861-6b09a3da-d167-468a-b277-b042f5a95286.png"></p>
 
 You can then choose a title for this new page:
