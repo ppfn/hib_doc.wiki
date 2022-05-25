@@ -107,4 +107,6 @@ Once cloned on your computer, you can manually edit any markdown file, commit th
 
 ## How can I update the sidebar menu?
 
-The sidebar menu is automatically generated and it updates itself at each modification of any of the pages using the [github-wiki-sidebar](https://www.npmjs.com/package/github-wiki-sidebar) tool. Please do not edit the sidebar (`_sidebar.md`) manually. 
+The sidebar menu is automatically generated and it updates itself at each modification of any of the pages using the [github-wiki-sidebar](https://www.npmjs.com/package/github-wiki-sidebar) tool. It may take up to a few minutes for the updated sidebar menu to appear.
+
+⚠️ Please do not edit the sidebar (`_sidebar.md`) manually. 
