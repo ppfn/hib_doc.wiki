@@ -75,8 +75,26 @@ While editing a Wiki page, you can change the title at the top of the editing pa
 
 ## How can I add pictures to pages?
 
+While in edit mode, you can directly add a picture dragging a file (png, jpg, gif, ...) from your local file explorer to the text area of the edit page.
+Your file will automatically be uploaded with a specific url and the something similar to the following will appear in the edit zone:
+```markdown
+![Image Name](https://user-images.githubusercontent.com/20931653/170152147-2f0da3a1-78d4-43ff-ae4c-4115cb5sdd79.png)
+```
+
+It is not possible to resize pictures added this way. If you want more control on how the image will appear you can copy the image url and use the \<img> HTML tags:
+```html
+<img height="200px" width="150px" src="https://user-images.githubusercontent.com/20931653/170152147-2f0da3a1-78d4-43ff-ae4c-4115cb5sdd79.png">
+```
+
 ## How can I write equations?
 
+GitHub just (half of may 2022) added support of LaTeX in the rendering of markdown files present in the repositories. Unfortunately, this features is not yet enabled on the Wiki pages.
+This should be corrected soon.
+
+Right now, the only solution is to include images of the equations. This can be easily done using tools such as `LaTeXiT`.
+
 ## Are there any tools to make editing easier/faster?
+
+
 
 ## How can I update the sidebar menu?
