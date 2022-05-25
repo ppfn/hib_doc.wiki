@@ -63,9 +63,15 @@ To create a link from a Wiki page to another within the edit mode, you can use t
   Result:
   >[Test to print](url-of-the-page)
 
-- Using HTML
+The url of a Wiki page is simply the title of the page, with all spaces replaced by dashes -, and all special characters (e.g. ! or ?) ignored.
+
+ℹ️ It is also possible to use the HTML tag \<a> \</a> to create links.
 
 ## How do I rename a page?
+
+While editing a Wiki page, you can change the title at the top of the editing page.
+
+⚠️ Renaming the title of a page will also change its url. All links to this page will then need to be updated with a the url. This operation can be done automatically by cloning the Wiki repository locally and using grep  and sed or a code editor to search and replace the links url by the correct one. If your are not sure, please use the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon directory to ask someone to rename the page.
 
 ## How can I add pictures to pages?
 
