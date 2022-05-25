@@ -2,8 +2,6 @@
 >We encourage Hibridon users to directly add/edit Wiki pages, or, report any missing or incorrect documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
 
 
-
-
 1. [How do I create a page?](#how-do-i-create-a-page)
 2. [How do I edit a page?](#how-do-i-edit-a-page)
 3. [How do I insert a new line?](#how-do-i-insert-a-new-line)
@@ -24,6 +22,12 @@ You can then choose a title for this new page:
 
 
 ℹ️ Try to choose something short but meaningful as the title of the page is used to create the associated markdown file that can then be referred to by [creating a link](#how-do-i-create-a-link).
+
+
+⚠️ If you want your new page to appear as a subpage of another page in the sidebar menu, its title must start by the title of the parent page, followed by three spaces, and then followed by the title of the subpage:
+  ```markdown
+  Title of the parent page   Title of the subpage
+  ```
 
 ## How do I edit a page?
 
@@ -64,6 +68,7 @@ To create a link from a Wiki page to another within the edit mode, you can use t
   >[Test to print](url-of-the-page)
 
 The url of a Wiki page is simply the title of the page, with all spaces replaced by dashes -, and all special characters (e.g. ! or ?) ignored.
+
 
 ℹ️ It is also possible to use the HTML tag \<a> \</a> to create links.
 
