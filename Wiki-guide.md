@@ -1,5 +1,5 @@
->This short guide has been written to facilitate contributions to the present Wiki.\
->We encourage Hibridon users to directly add/edit Wiki pages, or, report any missing or incorrect documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
+This short guide has been written to facilitate contributions to the present Wiki.
+We encourage Hibridon users to directly add/edit Wiki pages, or, report any missing or incorrect documentation using the [Issues board](https://github.com/hibridon/hibridon/issues) of the Hibridon repository.
 
 
 1. [How do I create a page?](#how-do-i-create-a-page)
