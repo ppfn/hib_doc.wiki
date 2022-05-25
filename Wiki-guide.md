@@ -55,6 +55,16 @@ Two new lines in the edit mode causes a paragraph break in the final rendering:
 
 ## How do I create a link?
 
+To create a link from a Wiki page to another within the edit mode, you can use the Markdown syntax:
+  Markdown code:
+  ```markdown
+  [Text to print](url-of-the-page)
+  ```
+  Result:
+  >[Test to print](url-of-the-page)
+
+- Using HTML
+
 ## How do I rename a page?
 
 ## How can I add pictures to pages?
