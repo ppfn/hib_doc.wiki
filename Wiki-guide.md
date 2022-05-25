@@ -81,7 +81,7 @@ Your file will automatically be uploaded with a specific url and the something s
 ![Image Name](https://user-images.githubusercontent.com/20931653/170152147-2f0da3a1-78d4-43ff-ae4c-4115cb5sdd79.png)
 ```
 
-It is not possible to resize pictures added this way. If you want more control on how the image will appear you can copy the image url and use the \<img> HTML tags:
+It is not possible to resize pictures added this way. If you want more control on how the image will appear you can copy the image url and use the \<img> HTML tag:
 ```html
 <img height="200px" width="150px" src="https://user-images.githubusercontent.com/20931653/170152147-2f0da3a1-78d4-43ff-ae4c-4115cb5sdd79.png">
 ```
@@ -95,6 +95,11 @@ Right now, the only solution is to include images of the equations. This can be 
 
 ## Are there any tools to make editing easier/faster?
 
+Using Git, this Wiki repository can be cloned locally:
+<p align="center"><img width="378" alt="Screenshot 2022-05-24 at 20 20 48" src="https://user-images.githubusercontent.com/20931653/170152691-c5385f9c-0d95-4f41-b209-d96a0206bfd5.png"></p>
 
+Once cloned on your computer, you can manually edit any markdown file, commit the modifications and then push them using Git.
 
 ## How can I update the sidebar menu?
+
+The sidebar menu is automatically generated and it updates itself at each modification of any of the pages using the [github-wiki-sidebar](https://www.npmjs.com/package/github-wiki-sidebar) tool. Please do not edit the sidebar (`_sidebar.md`) manually. 
