@@ -1,11 +1,11 @@
-### Collisions between a  1 Sigma Molecule and a Spherical Atom
+### Collisions between a  <sup>1</sup>&Sigma; Molecule and a Spherical Atom
 
 
 > BASISTYPE = 1
 >
 > System subroutine:  sy1sg
 >
-> Basis subroutine:  hibasis.f
+> Basis subroutine:  hiba01_1sg.F90
 >
 > Ref.  W. A. Lester, Jr., Meth. Comput. Phys.  **10** , 211 (1971).
 
@@ -30,12 +30,12 @@
 
 #### The system dependent input paramaters are as follows:
 
-- line **1** :  `NVIB`, `VIBMN`, `VIBMX`\
+- line **1**:  `NVIB`, `VIBMN`, `VIBMX`\
   where `NVIB` is the number of different vibrational levels included in the channel basis, and `VIBMN` and `VIBMX` are defined above.\
   ℹ️ Obviously, `NVIB` = `VIBMX` - `VIBMN` + 1
-- lines **2**, **5**, **8**,  ... :  `JMIN`, `JMAX`\
+- lines **2**, **5**, **8**,  ...:  `JMIN`, `JMAX`\
   minimum and maximum rotational quantum numbers for  each vibrational manifold
-- lines **3**, **6**, **9**,  ... :  `BROT`, `DROT`, `HROT`\
+- lines **3**, **6**, **9**,  ...:  `BROT`, `DROT`, `HROT`\
   rotational constants (wavenumbers) for  each vibrational manifold
-- lines **4**, **7**, **10**, ... :  `EVIB`\
+- lines **4**, **7**, **10**, ...:  `EVIB`\
   vibrational term (wavenumbers) for  each vibrational manifold
