@@ -24,7 +24,7 @@
   - `IGU` = +1 for *gerade* states (for heteronuclear molecules `IGU`should be +1)
   - `IGU` = -1 for *ungerade* states
 - `ISA`: nuclear permutation symmetry (*s*/*a* label) of states included in the expansion
-  If the flag `IHOMO` is .TRUE., then only *s* states will be included if `ISA` = +1 and only *a* states if `ISA ` = -1
+  If the flag `IHOMO` is .TRUE., then only *s* states will be included if `ISA` = +1 and only *a* states if `ISA` = -1
 #### The definition of the real system dependent parameters is as follows:
 
 - `BROT`: rotational constant
