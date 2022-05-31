@@ -1,4 +1,4 @@
-The default system parameters are those appropriate to collisions of N2 with Ar, which is used a test case:
+The default system parameters are those appropriate to collisions of N<sub>2</sub> with Ar, which is used a test case:
 
 ```
  *** Parameters:
