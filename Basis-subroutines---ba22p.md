@@ -11,6 +11,6 @@
 
 ⚠️ There are no integer system dependent parameters for this case.
 
-#### The definition of the real system dependent parameters is as follows, with values repeated for each vibrational level included:
+#### The definition of the real system dependent parameters is as follows:
 
 - `ASO`: spin-orbit constant of <sup>2</sup>P atom
