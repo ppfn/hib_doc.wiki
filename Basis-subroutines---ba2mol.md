@@ -28,5 +28,6 @@ Note that because of interchange symmetry, the last entry will automatically inc
 - `BROT`: rotational constant
 - `DROT`: centrifugal distortion constant
 - `HROT`: second centrifugal distortion constant
+
   *E*(*j*) = *B* *j* (*j* + 1) - *D* [*j* (*j* + 1)]<sup>2</sup> + *H* [*j* (*j* + 1)]<sup>3</sup>
 
