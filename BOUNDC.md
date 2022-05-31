@@ -2,7 +2,7 @@ The Hibridon code can determine energies and eigenvectors of weakly-bound states
 `BOUNDC` = .TRUE.
 This will invoke a variational calculation of all bound-state levels using the distributed Gaussian method of I. P. Hamilton and J. C. Light [J. Chem. Phys. **84**, 306 (1986)]. The R-dependence of the wavefunction will be expanded in a set of Gaussian functions
 
-![image](https://user-images.githubusercontent.com/20931653/171173593-f96ec781-327d-4253-b2f2-4d03fe4dc2c2.png)
+![image](https://user-images.githubusercontent.com/20931653/171174553-c3f1a68a-f07a-4306-bb0d-f88c24f51c9e.png)
 
 This set of functions is defined by several of the Hibridon input [parameters](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/params.html), as follows:
 - `R1`: smallest value of *R<sub>m</sub>*
