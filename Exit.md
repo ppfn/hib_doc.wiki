@@ -1,0 +1,1 @@
+The command `EXIT` terminates the currently running scattering program.
