@@ -1,5 +1,7 @@
 The Hibridon code can determine energies and eigenvectors of weakly-bound states as well as scattering and photodissociation cross sections. This involves only a slight change in the [methodology](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/boundstates.html). To determine bound-state energies, set
+
 `BOUNDC` = .TRUE.
+
 This will invoke a variational calculation of all bound-state levels using the distributed Gaussian method of I. P. Hamilton and J. C. Light [J. Chem. Phys. **84**, 306 (1986)]. The R-dependence of the wavefunction will be expanded in a set of Gaussian functions
 
 ![image](https://user-images.githubusercontent.com/20931653/171174553-c3f1a68a-f07a-4306-bb0d-f88c24f51c9e.png)
