@@ -9,7 +9,7 @@
 >
 > Ref. M. H. Alexander, B. Pouilly, and T. Duhoo, J. Chem. Phys. **99**, 1752 (1993).
 
-There are no integer system dependent parameters for this case.
+⚠️ There are no integer system dependent parameters for this case.
 
 #### The definition of the real system dependent parameters is as follows, with values repeated for each vibrational level included:
 
