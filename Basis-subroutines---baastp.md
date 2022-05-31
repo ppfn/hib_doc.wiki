@@ -28,7 +28,7 @@
 
 The rotational eigenfunctions of an asymmetric top are expanded in a symmetrized symmetric top basis as: [S. Green, J. Chem. Phys. **64**, 3463 (1976)]
 
-![image](https://user-images.githubusercontent.com/20931653/171144676-e720f6ad-d4cf-4a06-b674-c1fd4dfb3990.png)
+![image](https://user-images.githubusercontent.com/20931653/171144778-1c6802bc-6d98-4d72-8ad0-b771662b34db.png)
 
 where *s* is the symmetry index (+1 or −1). In this basis, the asymmetric top hamiltonian block diagonalizes into 4 groups: 
   - (1) *k* even, *s* = +1
