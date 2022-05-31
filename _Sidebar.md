@@ -20,6 +20,7 @@
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
   * [Boundary](./Boundary)
   * [Close coupled equations](./Close-coupled-equations)
+  * [DEBROGLI](./DEBROGLI)
   * [Examples](./Examples)
   * [FLAGHF](./FLAGHF)
   * [Files](./Files)
