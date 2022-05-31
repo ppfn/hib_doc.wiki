@@ -13,11 +13,11 @@ This set of functions is defined by several of the Hibridon input [parameters](h
 - `DELR`, `HSIMP`: The matrix elements of W(R) are evaluated by a Simpson's rule integration extending from `R1`–`DELR` to `R2`+`DELR` in steps of `HSIMP`.
 
 Reasonable starting values for these parameters are (see the file [bound_parameters](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/bound_parameters.html) for a detailed discussion of setting these parameters):
-  `SPAC`: 0.4
-  `C`: 0.5
-  `EIGMIN`: 1.e-6
-  `DELR`: 1
-  `DR`: 0.1
+  - `SPAC`: 0.4
+  - `C`: 0.5
+  - `EIGMIN`: 1.e-6
+  - `DELR`: 1
+  - `DR`: 0.1
 
 If the flag `CSFLAG` is .TRUE., then a bound-state calculation will be carried out within the centrifugal decoupling approximation including only channels for which the projection of the total angular momentum along `R` is equal to
 - [`NUMIN`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/numin.html), (if [`FLAGHF`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/flaghf.html) = .FALSE.)
