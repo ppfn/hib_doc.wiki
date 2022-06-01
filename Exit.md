@@ -1,1 +1,1 @@
-The command `EXIT` terminates the currently running scattering program.
+The commands [`QUIT`](quit) and, equivalently, `EXIT` terminate the currently running scattering program.
