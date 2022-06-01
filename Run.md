@@ -1,1 +1,1 @@
-The command `RUN` initiates a scattering calculation using the current input data (which you can examine using the `SHOW`.
+The command `RUN` initiates a scattering calculation using the current input data (which you can examine using the [`SHOW`](show).
