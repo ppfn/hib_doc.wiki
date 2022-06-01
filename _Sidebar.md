@@ -34,6 +34,7 @@
   * [PARTC](./PARTC)
   * [POT](./POT)
   * [PRXSEC](./PRXSEC)
+  * [Parallelism](./Parallelism)
   * [Quit](./Quit)
   * [Run](./Run)
   * [SHOW, SAVE, and READ](./SHOW,-SAVE,-and-READ)
