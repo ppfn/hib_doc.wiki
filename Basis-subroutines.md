@@ -92,7 +92,7 @@ Ref:  M. H. Alexander, B. Pouilly, and T. Duhoo, J. Chem. Phys.  99 , 1752 (1993
 Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
-### [15. An atom in a <sup>3</sup>P electronic state and a homonuclear diatomic - bah3p](Basis-subroutines---bah3p)
+### [16. An atom in a <sup>3</sup>P electronic state and a homonuclear diatomic - bah3p](Basis-subroutines---bah3p)
 Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
