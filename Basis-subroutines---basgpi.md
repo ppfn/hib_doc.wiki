@@ -31,7 +31,7 @@
   - `IGU` = 1 for gerade states
   - `IGU` = -1 for ungerade states
 
-  ⚠️ for heteronuclear molecules both IGUPI and IGUSG should be +1
+  ⚠️ for heteronuclear molecules both `IGUPI` and `IGUSG` should be +1
 
 - `NPARPI`: number of <sup>2</sup>&Pi; symmetry doublets included
   - `NPAR` = 2 will ensure both lambda doublets
