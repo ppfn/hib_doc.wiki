@@ -1,4 +1,4 @@
-### Collisional Mixing of <sup>2</sup><&Pi> and <sup>2</sup><&Sigma> states of a diatomic molecule induced by a spherical atom
+### Collisional Mixing of <sup>2</sup><&Pi;> and <sup>2</sup><&Sigma;> states of a diatomic molecule induced by a spherical atom
 
 
 > BASISTYPE = 4
