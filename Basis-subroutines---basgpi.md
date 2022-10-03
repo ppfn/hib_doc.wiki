@@ -20,7 +20,9 @@
 - `JMAX`: the maximum rotational angular momenta for each <sup>2</sup>&Pi; channel in each spin-orbit manifold with convention omega .le. j .le. jmax+0.5
 - `NMIN`: the minimum Hund's case (b) rotational angular momenta for the <sup>2</sup>&Sigma; state
 - `NMAX`: the maximum Hund's case (b) rotational angular momenta for the <sup>2</sup>&Sigma; state
+
   ⚠️ `JMIN`, `JMAX`, `NMIN`, `NMAX` are defined separately for each vibrational level
+
 - `IPERT`: Each vibrational Pi level ivp may be perturbed by one sigma vibrational level IVS. This level is given by ivs=ipert(ivp) (see hisysgpi)
 - `IGUPI`: permutation inversion symmetry of <sup>2</sup>&Pi; electronic state
   - `IGU` = 1 for gerade states
@@ -28,6 +30,7 @@
 - `IGUSG`: permutation inversion symmetry of <sup>2</sup>&Sigma; electronic state
   - `IGU` = 1 for gerade states
   - `IGU` = -1 for ungerade states
+
   ⚠️ for heteronuclear molecules both IGUPI and IGUSG should be +1
 
 - `NPARPI`: number of <sup>2</sup>&Pi; symmetry doublets included
