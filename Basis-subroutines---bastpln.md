@@ -1,4 +1,4 @@
-### Collisions between an Atom in a <sup>3</sup>P electronic state and a Homonuclear Diatomic
+### Collisions between of a symmetric top with a linear molecule in a <sup>1</sup><&Sigma> state
 
 
 > BASISTYPE = 9
