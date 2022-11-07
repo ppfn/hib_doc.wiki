@@ -14,7 +14,7 @@
 
 - `NUMPOT`: an index representing the particular potential used. This variable is passed to the POT subroutine
 
-- `IPOTSY`: cylindrical symmetry of potential. The variables (theta,phi) describing the angular expansion of the potential should be defined with the *a* inertial axis defined as the body-frame *z* axis and, if possible, the *xz* plane as a plane of symmetry of the molecule (in this case, `POTSY` = 2). If the flag `IHOMO` = .True., only terms with `LAMBDA` + `MU` equal to an integer multiple of `IPOTSY` can be included in the potential. Example: for H2O, `IPOTSY` = 2
+- `IPOTSY`: cylindrical symmetry of potential. The variables (theta,phi) describing the angular expansion of the potential should be defined with the *a* inertial axis defined as the body-frame *z* axis and, if possible, the *xz* plane as a plane of symmetry of the molecule (in this case, `POTSY` = 2). If the flag `IHOMO` = .True., only terms with `LAMBDA` + `MU` equal to an integer multiple of `IPOTSY` can be included in the potential. Example: for H<sub>2</sub>O, `IPOTSY` = 2
 
 - `IOP`: ortho/para label for molecular states of the asymmetric top. If `IHOMO` =.True. then
   - if `IOP` = 1: only para states included in channel expansion
