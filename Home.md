@@ -14,7 +14,7 @@
 
 Hibridon is a program package to solve the close-coupled equations which occur in the quantum treatment of inelastic atomic and molecular collisions.
 
-Gas-phase scattering, photodissociation, collisions of atoms and/or molecules with flat, and bound states of weakly-bound complexes can be treated.
+Gas-phase scattering, photodissociation, collisions of atoms and/or molecules with flat surfaces, and bound states of weakly-bound complexes can be treated.s
 
 Although the documentation present on this Wiki contains some general formal material, we assume here that you have some background with the quantum theory of inelastic scattering.
 
