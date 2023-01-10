@@ -24,18 +24,22 @@ To set these parameters, use the [OPTIMIZE](OPTIMIZE) [command](Commands) and pr
 ## Optimization of RSTART and LODG propagation
 
 First, disable the AIRY propagation by setting [AIRYFL](AIRYFL) = .false.
-In this step you will adjust the two parameters that control the LOGD integration. OPTIMIZE checks for convergence of the square of T matrix elements. The only levels checked are those which are explicity designated in the level lists [JOUT](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jout.html) and [INDOUT](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/indout.html).   Make sure these parameters are set so that you have selected a representative set of levels for your problem. Set the total angular momentum [JTOT1](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) to be small. Set [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) = [JTOT1](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html), and [JTOTD](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) = 1.
+In this step you will adjust the two parameters that control the LOGD integration. OPTIMIZE checks for convergence of the square of T matrix elements. The only levels checked are those which are explicity designated in the level lists [JOUT](JOUT) and [INDOUT](INDOUT). ⚠️ Make sure these parameters are set so that you have selected a representative set of levels for your problem. Set the total angular momentum [JTOT1](JTOT) to be small. Set [JTOT2](JTOT) = [JTOT1](JTOT), and [JTOTD](JTOT) = 1.
 
-First set [RSTART](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/rendld.html) sufficiently small that the integration is starting inside the classically forbidden region. Set [RENDLD](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/rendld.html) to be roughly 2 bohr outside the innermost classical turning point, which you can estimate using the [command](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/commands.html) [TURN](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/turn.html). First optimize the parameter [SPAC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/spac.html) as follows:
-OPT,SPAC,{valmax},{valmin},0.7
-where {valmax} is the initial value, typically 0.5 times the deBroglie wavelength (which can be found using the [command](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/commands.html) [DEBROGLI](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/debrogli.html)), and {valmin} is typically 0.05*valmax.
+  - First set [RSTART](RSTART) sufficiently small that the integration is starting inside the classically forbidden region. Set [RENDLD](RENDLD) to be roughly 2 bohr outside the innermost classical turning point, which you can estimate using the [command](Commands) [TURN](TURN-and-MINPOT). First optimize the parameter [SPAC](SPAC as follows:
+    ```
+    OPT,SPAC,{valmax},{valmin},0.7
+    ```
+    where {valmax} is the initial value, typically 0.5 times the deBroglie wavelength (which can be found using the [command](Commands) [DEBROGLI](DEBROGLI)), and {valmin} is typically 0.05*valmax.
 
-When you have found a reasonable value of [SPAC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/spac.html) save the parameters (using the [command](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/commands.html) [SAVE](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/save.html)) and then procede to adjust the value of [RSTART](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/rendld.html) as follows:
-OPT,RSTART,{valmax},{valmin},1,-0.25
-where now 
-{valmax} = innermost turning point - 0.2 bohr 
-{valmin} = {valmax} - 1.5 bohr
-when this is complete, [save](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/save.html) the optimized value of [RSTART](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/rendld.html).
+  - When you have found a reasonable value of [SPAC](SPAC) save the parameters (using the [command](Commands) [SAVE](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/save.html)) and then proceed to adjust the value of [RSTART](RSTART) as follows:
+    ```
+    OPT,RSTART,{valmax},{valmin},1,-0.25
+    ``
+  where now 
+    - {valmax} = innermost turning point - 0.2 bohr 
+    - {valmin} = {valmax} - 1.5 bohr
+    when this is complete, [save](save) the optimized value of [RSTART](RSTART).
 
 
 ## Optimization of AIRY propagation
