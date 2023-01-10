@@ -74,6 +74,7 @@
   * [PRLOGD](./PRLOGD)
   * [PRPART and WRPART](./PRPART-and-WRPART)
   * [PRSMAT and WRSMAT](./PRSMAT-and-WRSMAT)
+  * [PRT2 and T2TEST](./PRT2-and-T2TEST)
   * [PRXSEC](./PRXSEC)
   * [Parallelism](./Parallelism)
   * [Parameters](./Parameters)
