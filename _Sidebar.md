@@ -61,6 +61,7 @@
   * [MACHDAT](./MACHDAT)
   * [MRCRS](./MRCRS)
   * [Memory requirements](./Memory-requirements)
+  * [NERG](./NERG)
   * [NOPRIN](./NOPRIN)
   * [Output files](./Output-files)
   * [PARTC](./PARTC)
