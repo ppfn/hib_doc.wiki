@@ -22,7 +22,7 @@ new value = (old value) * FACT + STEP
 
 - ACCAV, ACCMAX, THRESH:  The optimization is stopped when, for two subsequent runs, both the average percentage difference between the S matrices (or the moduli of the Smatrices) is smaller than ACCAV and the maximum percentage difference between the S matrices (or between the moduli of the Smatrices) is smaller than ACCMAX. In this comparison all S-matrix elements of magnitude less than THRESH are neglected. If THRESH is positive, or zero, then the comparison involves the moduli of the S-matrix elements. If THRESH is negative, then the comparison involves both the real and imaginary parts of the S matrix.
 
-The optimization is performed only for Jtot = [JTOT1](JTOT)
+The optimization is performed only for $_{\rm Jtot} = [JTOT1](JTOT)
 
 Values for {pname}, IVAL, and FVAL must be given. If values for the other variables are omitted (see below), then default values are assigned as follows:
 
