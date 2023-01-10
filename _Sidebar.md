@@ -55,7 +55,7 @@
   * [JOUT](./JOUT)
   * [JTOT](./JTOT)
   * [LAMIN, LAMAX, and MPROJ](./LAMIN,-LAMAX,-and-MPROJ)
-  * [LOGDFL](./LOGDFL)
+  * [LOGDFL and PRLOGD](./LOGDFL-and-PRLOGD)
   * [LSCREEN](./LSCREEN)
   * [MACHDAT](./MACHDAT)
   * [MRCRS](./MRCRS)
