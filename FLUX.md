@@ -64,11 +64,11 @@ If `IFLUX = 4` then {additional variables} designates
   - `nstate`:  The number of states for which the asymptotic → locally adiabatic transformation matrix is to be printed out
   - `Rmin`:  The minimum value of R at which the asymptotic → locally adiabatic transformation matrix is to be printed
 
-  - `δR`:  The step size
+  - `DR`:  The step size
 
   - `Rmax`:  The maximum value of R at which the asymptotic --> locally adiabatic transformation matrix is to be printed
 
-If the variable δR is ≤ 0, then the transformation matrix is printed out just for R=Rmin. Otherwise, the transformation matrix is printed out for R = Rmin : δR : Rmax.
+If the variable DR is ≤ 0, then the transformation matrix is printed out just for R=Rmin. Otherwise, the transformation matrix is printed out for R = Rmin : DR : Rmax.
 
 ❗nstate cannot exceed 12, it will be truncated if the input value exceeds 12.
 
