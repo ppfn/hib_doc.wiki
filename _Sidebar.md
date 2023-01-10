@@ -40,6 +40,7 @@
   * [Exit](./Exit)
   * [FLAGHF](./FLAGHF)
   * [FLAGSU](./FLAGSU)
+  * [FLUX](./FLUX)
   * [Files](./Files)
   * [Flags](./Flags)
   * [INDOUT](./INDOUT)
