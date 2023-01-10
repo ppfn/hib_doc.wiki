@@ -49,6 +49,7 @@
   * [INDOUT](./INDOUT)
   * [INPUT](./INPUT)
   * [INTCRS](./INTCRS)
+  * [IPOS](./IPOS)
   * [JLPAR](./JLPAR)
   * [JOB](./JOB)
   * [JOUT](./JOUT)
