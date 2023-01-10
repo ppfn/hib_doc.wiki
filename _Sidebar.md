@@ -44,6 +44,7 @@
   * [FSTFAC](./FSTFAC)
   * [Files](./Files)
   * [Flags](./Flags)
+  * [HYPXSC](./HYPXSC)
   * [INDOUT](./INDOUT)
   * [JLPAR](./JLPAR)
   * [JOB](./JOB)
