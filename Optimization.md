@@ -82,22 +82,27 @@ In general, you don't need to search for a precise minimum in the function ($N_L
 
 ## Determination of number of partial waves
 
-At this point, if you are treating a collision problem, you need to determine how many partial waves are required to optain convergence in the differential or integral cross sections of interest. This is governed by the value of the parameter [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html)
-In the case of differential cross sections, use a representative channel basis, but smaller than that necessary for convergence, and a large value of [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html)
-Determine the differential cross sections for several transitions of interest, over a coarse angular grid, using the [DIFCRS](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/difcrs.html) command. Successively increase the parameter jtotend in the call list to [DIFCRS](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/difcrs.html) until convergence is reached.
+At this point, if you are treating a collision problem, you need to determine how many partial waves are required to optain convergence in the differential or integral cross sections of interest. This is governed by the value of the parameter [JTOT2](JTOT)
 
-In the case of integral cross sections, use a representative channel basis, but smaller than that necessary for convergence, and a large value of [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html), and a moderate value of [JTOTD](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) (JTOTD = 3 - 5).
-Determine the partial inelastic (or elastic) cross sections for several transitions of interest, using the [PARTC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/partc.html) command. For the output (which will appear at the console as well as in the file {jobname}.psc, you will be able to judge how large a value of [JTOT2](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) is necessary.
+- In the case of differential cross sections, use a representative channel basis, but smaller than that necessary for convergence, and a large value of [JTOT2](JTOT)
 
-The, decrease [JTOTD](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/jtot1.html) until you have reached convergence in the integral cross sections.
+  Determine the differential cross sections for several transitions of interest, over a coarse angular grid, using the [DIFCRS](DIFCRS) command. Successively increase the parameter jtotend in the call list to [DIFCRS](DIFCRS) until convergence is reached.
 
- Remember, convergence of integral or differential cross sections to within 1% is usually well within the errors bars of most (if not all) experiments.
- In the case of [photodissociation](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/photof.html), or collisions with [surfaces](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/flagsu.html), only one partial wave is involved. Consequently, this optimization step can be skipped.
+- In the case of integral cross sections, use a representative channel basis, but smaller than that necessary for convergence, and a large value of [JTOT2](JTOT), and a moderate value of [JTOTD](JTOT) (JTOTD = 3 - 5).
+
+Determine the partial inelastic (or elastic) cross sections for several transitions of interest, using the [PARTC](PARTC) command. For the output (which will appear at the console as well as in the file {jobname}.psc, you will be able to judge how large a value of [JTOT2](JTOT) is necessary.
+
+The, decrease [JTOTD](JTOT) until you have reached convergence in the integral cross sections.
+
+⚠️ Remember, convergence of integral or differential cross sections to within 1% is usually well within the errors bars of most (if not all) experiments.
+
+⚠️ In the case of [photodissociation](Photodissociation), or collisions with [surfaces](FLAGSU), only one partial wave is involved. Consequently, this optimization step can be skipped.
 
 
 ## Size of channel basis
 
-Once you have decided on the parameters which control the integration and the parameters which control the partial wave sum, you need only decide on the size of the channel basis. The number of channels is, of course, dependnet on the particular [system](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/systems.html) and/or [BASIS](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/basis.html) subroutine selected. In many cases, this is controled by the parameter JMAX. By following a similar procedure outlined in step #4 above (optimization of the partial wave sum), one can decide how large a channel basis is necessary to obtain convergence.
+Once you have decided on the parameters which control the integration and the parameters which control the partial wave sum, you need only decide on the size of the channel basis. The number of channels is, of course, dependnet on the particular system and/or [BASIS](Basis-subroutines) subroutine selected. In many cases, this is controled by the parameter JMAX. By following a similar procedure outlined in step #4 above (optimization of the partial wave sum), one can decide how large a channel basis is necessary to obtain convergence.
+
 Unfortunately, since the cpu requirement of any close-coupled calculation goes up as the thirdpower of the number of channels, the choice of the maximum size of the channel basis may involve significant computational effort.
 
  Remember, convergence of integral or differential cross sections to within 1% is usually well within the errors bars of most (if not all) experiments.
