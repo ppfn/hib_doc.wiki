@@ -1,1 +1,39 @@
-~
+The scattering calculation is controlled by a number of logical flags
+To change values of flags, enter the command
+```
+FLAG1=VAL1,FLAG2=VAL2 etc.
+```
+different flags can be separated by commas or by semicolons.
+
+The Hibridon input driver is not case sensitive, so flags can be entered in either upper or lower case. Flags may be abbreviated, although you will have to expand the abbreviation the flag if there is an ambiguity.
+
+The default values of the various flags are:
+
+  - [AIRYFL](AIRYFL)=T 
+  - [BASTST](BASTST)=F
+  - [BATCH](BATCH)=F
+  - [BOUNDC](BOUNDC)=F
+  - [CHLIST](CHLIST)=T
+  - [CSFLAG](CSFLAG)=F
+  - [FLAGHF](FLAGHF)=F
+  - [FLAGSU](FLAGSU)=F
+  - [IHOMO](IHOMO)=T
+  - [IPOS](IPOS)=F
+  - [LOGDFL](LOGDFL)=T
+  - [NOPRIN](NOPRIN)=F
+  - [NUCROS](NUCROS)=F
+  - [PHOTOF](PHOTOF)=F
+  - [PRAIRY](PRAIRY)=F
+  - [PRLOGD](PRLOGD)=F
+  - [PRPART](PRPART)=F
+  - [PRSMAT](PRSMAT)=F
+  - [PRT2](PRT2)=T
+  - [PRXSEC](PRXSEC)=T
+  - [READPT](READPT)=F
+  - [RSFLAG](RSFLAG)=F
+  - [T2TEST](T2TEST)=F
+  - [TWOMOL](TWOMOL)=F
+  - [WAVEFL](WAVEFL)=F
+  - [WRPART](WRPART)=F
+  - [WRSMAT](WRSMAT)=T
+  - [WRXSEC](WRXSEC)=F
