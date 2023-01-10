@@ -69,7 +69,7 @@
   * [NUMIN and NUMAX](./NUMIN-and-NUMAX)
   * [OPTIMIZE](./OPTIMIZE)
   * [Optimization](./Optimization)
-  * [Output files](./Output-files)
+  * [Output](./Output)
   * [PARTC](./PARTC)
   * [POT](./POT)
   * [PRLOGD](./PRLOGD)
