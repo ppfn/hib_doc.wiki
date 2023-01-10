@@ -25,6 +25,7 @@
   * [CHECK](./CHECK)
   * [CHLIST](./CHLIST)
   * [Close coupled equations](./Close-coupled-equations)
+  * [Commands](./Commands)
   * [Continuous Integration](./Continuous-Integration)
   * [Coupled state](./Coupled-state)
   * [DEBROGLI](./DEBROGLI)
