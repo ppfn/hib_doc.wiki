@@ -35,6 +35,7 @@
   * [Defaults](./Defaults)
   * [EADIAB](./EADIAB)
   * [ENERG](./ENERG)
+  * [Energy](./Energy)
   * [Examples](./Examples)
   * [Exit](./Exit)
   * [FLAGHF](./FLAGHF)
