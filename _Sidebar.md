@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [AIRYFL](./AIRYFL)
   * [BOUNDC](./BOUNDC)
   * [Basis subroutines](./Basis-subroutines)
     * [ba1del](./Basis-subroutines---ba1del)
@@ -18,7 +19,6 @@
     * [bastp](./Basis-subroutines---bastp)
     * [bastp1](./Basis-subroutines---bastp1)
     * [bastpln](./Basis-subroutines---bastpln)
-    * [bausr](./Basis-subroutines---bausr)
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
   * [Boundary](./Boundary)
   * [Close coupled equations](./Close-coupled-equations)
