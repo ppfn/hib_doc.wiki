@@ -49,19 +49,23 @@ $F_{ij}(R) = \sum_{m=1}^M C_{mi}^{(j)} \chi_m(R) $.  (9)
 
 As in any standard linear variational technique, the energy and eigenfunction of the nth bound state is obtained by diagonalization of the matrix of the full Hamiltonian
 
-$\mathbf{H}(R) = \mathbf{1} \frac{\partial^2}{\partial R^2}+ \mathbf{W}(R)  (10)
+$\mathbf{H}(R) = \mathbf{1} \frac{\partial^2}{\partial R^2}+ \mathbf{W}(R)$  (10)
 
 in the $\chi(R)$ basis. The dimensions of this Hamiltonian matrix are $M \times N_{\rm ch}$, where $M$ is the dimensionality of the $\chi(R)$ basis and $N_{\rm ch}$ is the number of internal states (channels). In the present implementation within Hibridon code, the distributed Gaussian basis of Hamilton and Light [6] is used, in which
 
- $\chi_m(R) = \exp{-\alpha(R-R_m)^2}$  .  (11)
+ $\chi_m(R) = \exp^{-\alpha(R-R_m)^2}$.  (11)
 
 ## Coupled States Approximation
 
-Similarly to the treatment of molecular scattering, the [Coupled-States](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/coupledstates.html) approximation can be made for bound states. (This is sometimes called the centrifugal decoupling (CD) approximation [1]). Here, the energies and eigenfunctions refer to a system in which the projection of the total angular momentum along R is assumed to be conserved, so that this projection is a good quantum number.
-The Hibridon code will calculate bound-state energies if the flag [BOUNDC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/bound.html) is set .TRUE.
-   Another, powerful program package for the solution of the close-coupled equations for bound states is the [BOUND](http://www.dur.ac.uk/~dch0www/Staff/jmh) code developed by J. Hutson.
-References
+Similarly to the treatment of molecular scattering, the [Coupled-States](Coupled-state) approximation can be made for bound states. (This is sometimes called the centrifugal decoupling (CD) approximation [1]). Here, the energies and eigenfunctions refer to a system in which the projection of the total angular momentum along R is assumed to be conserved, so that this projection is a good quantum number.
+The Hibridon code will calculate bound-state energies if the flag [BOUNDC](BOUNDC) is set .TRUE.
 
+Another, powerful program package for the solution of the close-coupled equations for bound states is the [BOUND](http://www.dur.ac.uk/~dch0www/Staff/jmh) code developed by J. Hutson.
+
+
+***
+
+References:
 1. J. M. Hutson in Advances in Molecular Vibrations and Collision Dynamics, edited by J. M. Bowman and M. A. Ratner (JAI Press, Greenwich, CT, 1991) 1A, p. 1. 
 2. S. L. Holmgren, M. Waldman, and W. Klemperer, J. Chem. Phys. 67, 4414 (1977). 
 3. M. H. Alexander, S. Gregurick, and P. J. Dagdigian, J. Chem. Phys. 101, 2887 (1994). 
