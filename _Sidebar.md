@@ -88,6 +88,7 @@
   * [Restarting](./Restarting)
   * [Run](./Run)
   * [SHOW, SAVE, and READ](./SHOW,-SAVE,-and-READ)
+  * [SPAC](./SPAC)
   * [SYSDAT](./SYSDAT)
   * [Systems](./Systems)
   * [TOLAI and RINCR](./TOLAI-and-RINCR)
