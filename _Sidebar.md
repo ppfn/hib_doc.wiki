@@ -33,6 +33,7 @@
   * [DIFCRS](./DIFCRS)
   * [DIFFER](./DIFFER)
   * [Defaults](./Defaults)
+  * [EADIAB](./EADIAB)
   * [ENERG](./ENERG)
   * [Examples](./Examples)
   * [Exit](./Exit)
