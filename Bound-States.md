@@ -1,3 +1,4 @@
+## Introduction
 In an entirely equivalent manner to the description of molecular collisions, one can make a [Close-Coupled (CC)](Close-coupled-equations) expansion for wavefunctions of bound states of weakly bound complexes. For more detail we refer the reader to an excellent review by Hutson.[1] The wavefunction of the complex is expanded in a complete set of internal states of the system, usually constructed as direct products of the internal states of one (or both) fragments, multiplied by angular functions which describe the rotation of one collision partner about the other. As in the [CC](Close-coupled-equations) description of scattering we designate these internal states as (r), where r designates the internal coordinates. Each internal state is called a channel. The full wavefunction of the complex is written as:
 
 $\Psi(\mathbf{R}, \mathbf{r}) = \sum \mathbf{F}(\mathbf{R}) \times \Phi(\mathbf{r})$    (1)
@@ -23,32 +24,38 @@ $(l^2)_{ii} = \frac{h^2}{2mR^2} l_i (l_i + 1)$,   (5)
 
 where l_i is the relative orbital angular momentum in the ith channel. In Eq. (3) the matrix $\mathbf{V}(R)$ is the (full, symmetric) matrix of the coupling potential.
 
-Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
+Diagonalization of the $\mathbf{W}(R)$ matrix yields the diagonal matrix of adiabatic wavevectors $\mathbf{k}(R)$. The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, $\Phi(\mathbf{r})$. If $\mathbf{C}(R)$ designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
 
-e(R) = C(R)T V(R) C(R) .   (6)
-Energies and Wavefuntions
+$e(R) = \mathbf{C}(R)^T \mathbf{V}(R) \mathbf{C}(R)$.   (6)
 
-In the adiabatic bender treatment of bound states,[2,3] these adiabatic energies define a set of one-dimensional potentials in R. The wavefunctions and energies of these one-dimensional potentials can be obtained by any standard numerical integration technique, such as the Numerov method.[4] These wavefunctions are the adiabatic-bender approximations to the full wavefunctions of the bend-stretch states of the complex.
-Alternatively, the energies and wavefunctions can be obtained by a dual numerical propagation of the the matrix of solutions F(R). Propagation is outward from a value of the interparticle distance R = Rstart, which lies well inside the innermost classical turning point, and inward from R = Rend, which lies well outside the outermost classical turning point. The outwardly and inwardly propagated solution matrices are matched at a distance R = Rmatch. Only at the allowed energies of the system will you be able to match, without discontinuity, both the wavefunction and its first derivative.
+## Energies and Wavefuntions
+
+In the adiabatic bender treatment of bound states,[2, 3] these adiabatic energies define a set of one-dimensional potentials in R. The wavefunctions and energies of these one-dimensional potentials can be obtained by any standard numerical integration technique, such as the Numerov method.[4] These wavefunctions are the adiabatic-bender approximations to the full wavefunctions of the bend-stretch states of the complex.
+Alternatively, the energies and wavefunctions can be obtained by a dual numerical propagation of the the matrix of solutions F(R). Propagation is outward from a value of the interparticle distance $R = R_{\rm start}$, which lies well inside the innermost classical turning point, and inward from $R = R_{\rm end}$, which lies well outside the outermost classical turning point. The outwardly and inwardly propagated solution matrices are matched at a distance $R = R_{\rm match}$. Only at the allowed energies of the system will you be able to match, without discontinuity, both the wavefunction and its first derivative.
 
 Great numerical stability is obtained by propagation of the logarithmic derivative of the solution matrix F(R), namely
 
-Y(R) = F´(R)F(R)- 1  (7)
+$\mathbf{Y}(R) = \mathbf{F}'(R)\mathbf{F}(R)- 1$  (7)
+
 rather than the solution matrix itself. The matching condition is [5]
 
-| Yo(Rmatch, E) - Yi(match, E) | = 0 ,  (8)
-where the subscripts o and i designate, respectively, the logderivative matrices at R = Rmatch obtained from the outward and inward propagations. A good initial estimate of the roots of the determinant in Eq. (8) can be obtained from a prior adiabatic bender calculation.
+$|\mathbf{Y_o}(R_{\rm match}, E) - \mathbf{Y_i}(R_{\rm match}, E)| = 0$,  (8)
 
-Equivalently, the energies and wavefunctions can be obtained variationally. Here, each element of the solution matrix, Fi,j(R), is expanded in terms of a set of functions
+where the subscripts $o$ and $i$ designate, respectively, the logderivative matrices at $R = R_{\rm match}$ obtained from the outward and inward propagations. A good initial estimate of the roots of the determinant in Eq. (8) can be obtained from a prior adiabatic bender calculation.
 
- .  (9)
+Equivalently, the energies and wavefunctions can be obtained variationally. Here, each element of the solution matrix, $F_{i,j}(R)$ is expanded in terms of a set of functions
+
+$F_{ij}(R) = \sum_{m=1}^M C_{mi}^{(j)} \chi_m(R) $.  (9)
+
 As in any standard linear variational technique, the energy and eigenfunction of the nth bound state is obtained by diagonalization of the matrix of the full Hamiltonian
 
-H(R) = 1 2/ R2 + W(R)  (10)
-in the (R) basis. The dimensions of this Hamiltonian matrix are MxNch, where M is the dimensionality of the (R) basis and Nch is the number of internal states (channels). In the present implementation within HibridonTM code, the distributed Gaussian basis of Hamilton and Light[6] is used, in which
+$\mathbf{H}(R) = \mathbf{1} \frac{\partial^2}{\partial R^2}+ \mathbf{W}(R)  (10)
 
- .  (11)
-Coupled States Approximation
+in the $\chi(R)$ basis. The dimensions of this Hamiltonian matrix are $M \times N_{\rm ch}$, where $M$ is the dimensionality of the $\chi(R)$ basis and $N_{\rm ch}$ is the number of internal states (channels). In the present implementation within Hibridon code, the distributed Gaussian basis of Hamilton and Light [6] is used, in which
+
+ $\chi_m(R) = \exp{-\alpha(R-R_m)^2}$  .  (11)
+
+## Coupled States Approximation
 
 Similarly to the treatment of molecular scattering, the [Coupled-States](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/coupledstates.html) approximation can be made for bound states. (This is sometimes called the centrifugal decoupling (CD) approximation [1]). Here, the energies and eigenfunctions refer to a system in which the projection of the total angular momentum along R is assumed to be conserved, so that this projection is a good quantum number.
 The Hibridon code will calculate bound-state energies if the flag [BOUNDC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/bound.html) is set .TRUE.
