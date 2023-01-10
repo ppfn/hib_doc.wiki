@@ -45,6 +45,7 @@
   * [Files](./Files)
   * [Flags](./Flags)
   * [HYPXSC](./HYPXSC)
+  * [IHOMO](./IHOMO)
   * [INDOUT](./INDOUT)
   * [JLPAR](./JLPAR)
   * [JOB](./JOB)
