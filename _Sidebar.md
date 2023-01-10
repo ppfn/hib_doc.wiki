@@ -73,6 +73,7 @@
   * [POT](./POT)
   * [PRLOGD](./PRLOGD)
   * [PRPART and WRPART](./PRPART-and-WRPART)
+  * [PRSMAT and WRSMAT](./PRSMAT-and-WRSMAT)
   * [PRXSEC](./PRXSEC)
   * [Parallelism](./Parallelism)
   * [Parameters](./Parameters)
