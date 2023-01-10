@@ -7,19 +7,21 @@ Substitution of expansion (1) into the Schrödinger equation, premultiplication 
 
 The general structure of these coupled second-order differential equations is expressed by the matrix equation:
 
-$\left[ \mathbf{1} \frac{\partial^2}{\partial R^2} + \mathbf{W}(R) \right] \mathbf{F}(R) = 0$   (2)
+$\left[ \mathbf{1} \frac{\partial^2}{\partial R^2} + \mathbf{W}(R) \right] \mathbf{F}(R) = 0$.   (2)
 
 Here $\mathbf{1}$ designates the identity matrix, $R$ is the interparticle distance, and the matrix $\mathbf{W}(R)$ is given by
 
-$\mathbf{W}(R) = \mathbf{k}^2 - \mathbf{l}^2 - \frac{2m}{h^2} \mathbf{V}(R)$   (3)
+$\mathbf{W}(R) = \mathbf{k}^2 - \mathbf{l}^2 - \frac{2m}{h^2} \mathbf{V}(R)$,   (3)
 
-where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and k2 and l2 designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
+where $h$ designates Planck's constant divided by 2, $m$ is the reduced mass of the collision system and $\mathbf{k}^2$ and $\mathbf{l}^2$ designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
 
-(k2)ii = (2 m / h2 ) (E - ei) ,   (4)
-where E is the total energy and ei is the internal energy of the ith channel. Also, we have
+$(k^2)_{ii} = \frac{2m}{h^2}(E-e_i)$,    (4)
 
-(l2)ii = (h2/2 mR2) li (li + 1) ,   (5)
-where li is the relative orbital angular momentum in the ith channel. In Eq. (3) the matrix V(R) is the (full, symmetric) matrix of the coupling potential.
+where $E$ is the total energy and $e_i$ is the internal energy of the ith channel. Also, we have
+
+$(l^2)_{ii} = \frac{h^2}{2mR^2} l_i (l_i + 1)$,   (5)
+
+where l_i is the relative orbital angular momentum in the ith channel. In Eq. (3) the matrix $\mathbf{V}(R)$ is the (full, symmetric) matrix of the coupling potential.
 
 Diagonalization of the W(R) matrix yields the diagonal matrix of adiabatic wavevectors k(R). The eigenvectors define the locally adiabatic states, which are transformations of the internal states used to expand the scattering wavefunction, (r). If C(R) designates the matrix of eigenvectors, column ordered, then the diagonal matrix of adiabatic energies is defined as
 
