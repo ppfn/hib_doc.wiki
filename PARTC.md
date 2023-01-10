@@ -17,6 +17,6 @@ where
   - ienerg:  the cardinal value of the [energy](ENERG) for which the partial cross section have been computed. i.e. if ienerg = 2, then the second energy partial cross sections [{jobname}2.pcs] are printed
 
 The default input parameters are:
-- `JOB`:  The name of the current job, specified by the [JOB](JOB)=*{jobname}* command; by default Job
+- `JOB`:  The name of the current job, specified by the [JOB](Files)=*{jobname}* command; by default Job
 - `IENERG`:  1
 

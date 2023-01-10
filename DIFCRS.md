@@ -15,7 +15,7 @@ where
   - [`JLPAR`](JLPAR) = 0 (this generates S matrices for both parities)
   - [`JTOT1`](JTOT) = 1 (ensuring the determination of S-matrices at every partial wave)
   - [`WRSMAT`](WRSMAT) = .true. (ensuring that the S-matrices are written to file {jobname}.smt).
-The default value of {jobname} is the value you have set with the command [JOB](JOB), or, if no value has been set, {jobname}=JOB
+The default value of {jobname} is the value you have set with the command [JOB](Files), or, if no value has been set, {jobname}=JOB
 
 - j1,in1  rotational quantum number and additional index for the initial state
 
