@@ -1,6 +1,6 @@
 In most scattering problems the potential is expanded as
 
-$V(R, \theta) = V_{00}(R) + \sum V_{\lambda}(R) \times f_1(\theta) + \sum V_{\lambda}(R) \times f_2(\theta) + ...$
+$V(R, \theta) = V_{00}(R) + \sum V_{\lambda}(R) \times f_1(\theta) + \sum V_{\lambda}(R) \times f_2(\theta) +\ ...$
 
 
 where f_i(\theta) can designate ordinary or associated Legendre polynomials, spherical harmonics, etc.
