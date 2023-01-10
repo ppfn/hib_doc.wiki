@@ -1,7 +1,7 @@
 In an entirely equivalent manner to the description of molecular collisions, one can make a [Close-Coupled (CC)](Close-coupled-equations) expansion for wavefunctions of bound states of weakly bound complexes. For more detail we refer the reader to an excellent review by Hutson.[1] The wavefunction of the complex is expanded in a complete set of internal states of the system, usually constructed as direct products of the internal states of one (or both) fragments, multiplied by angular functions which describe the rotation of one collision partner about the other. As in the [CC](Close-coupled-equations) description of scattering we designate these internal states as (r), where r designates the internal coordinates. Each internal state is called a channel. The full wavefunction of the complex is written as:
-```
-(R, r) =  F (R) x (r)  (1)
-```
+
+$\Psi(\mathbf{R}, \mathbf{r}) = \sum \mathbf{F}(\mathbf{R}) \times \Phi(\mathbf{r})$    (1)
+
 The nth column of the F(R) matrix defines the expansion coefficients for the nth bound state.
 Substitution of expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F (R), which are identical to the [CC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/closecoupled.html) description of molecular scattering.
 
