@@ -19,12 +19,12 @@ The default values of the various flags are:
   - [FLAGSU](FLAGSU)=F
   - [IHOMO](IHOMO)=T
   - [IPOS](IPOS)=F
-  - [LOGDFL](LOGDFL)=T
+  - [LOGDFL](LOGDFL-and-PRLOGD)=T
   - [NOPRIN](NOPRIN)=F
   - [NUCROS](NUCROS)=F
   - [PHOTOF](PHOTOF)=F
   - [PRAIRY](AIRYFL-and-PRAIRY)=F
-  - [PRLOGD](PRLOGD)=F
+  - [PRLOGD](LOGDFL-and-PRLOGD)=F
   - [PRPART](PRPART)=F
   - [PRSMAT](PRSMAT)=F
   - [PRT2](PRT2)=T
