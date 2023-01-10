@@ -47,6 +47,7 @@
   * [HYPXSC](./HYPXSC)
   * [IHOMO](./IHOMO)
   * [INDOUT](./INDOUT)
+  * [INPUT](./INPUT)
   * [JLPAR](./JLPAR)
   * [JOB](./JOB)
   * [JOUT](./JOUT)
