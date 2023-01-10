@@ -1,3 +1,5 @@
+## Introduction
+
 In order to carry out scattering calculations on a particular system you must first decide on the values of the parameters which control:
   - The starting point of the integration of the coupled equations. This is set by the parameter [RSTART](RSTART)
 
