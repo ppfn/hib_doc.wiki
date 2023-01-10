@@ -35,7 +35,7 @@ In this step you will adjust the two parameters that control the LOGD integratio
   - When you have found a reasonable value of [SPAC](SPAC) save the parameters (using the [command](Commands) [SAVE](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/save.html)) and then proceed to adjust the value of [RSTART](RSTART) as follows:
     ```
     OPT,RSTART,{valmax},{valmin},1,-0.25
-    ``
+    ```
   where now 
     - {valmax} = innermost turning point - 0.2 bohr 
     - {valmin} = {valmax} - 1.5 bohr
