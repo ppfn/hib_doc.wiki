@@ -65,6 +65,7 @@
   * [NIOUT](./NIOUT)
   * [NNOUT](./NNOUT)
   * [NOPRIN](./NOPRIN)
+  * [NUD and NUCROS](./NUD-and-NUCROS)
   * [NUMIN and NUMAX](./NUMIN-and-NUMAX)
   * [Output files](./Output-files)
   * [PARTC](./PARTC)
