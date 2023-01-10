@@ -71,6 +71,7 @@
   * [Output](./Output)
   * [PARTC](./PARTC)
   * [POT](./POT)
+  * [PRINTC](./PRINTC)
   * [PRLOGD](./PRLOGD)
   * [PRPART and WRPART](./PRPART-and-WRPART)
   * [PRSMAT and WRSMAT](./PRSMAT-and-WRSMAT)
