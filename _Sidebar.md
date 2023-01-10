@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [AIRYFL](./AIRYFL)
+  * [AIRYFL and PRAIRY](./AIRYFL-and-PRAIRY)
   * [BOUNDC](./BOUNDC)
   * [Basis subroutines](./Basis-subroutines)
     * [ba1del](./Basis-subroutines---ba1del)
