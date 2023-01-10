@@ -22,6 +22,7 @@
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
   * [Bound States](./Bound-States)
   * [Boundary](./Boundary)
+  * [CHECK](./CHECK)
   * [Close coupled equations](./Close-coupled-equations)
   * [Continuous Integration](./Continuous-Integration)
   * [Coupled state](./Coupled-state)
