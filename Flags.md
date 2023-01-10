@@ -25,7 +25,7 @@ The default values of the various flags are:
   - [PHOTOF](PHOTOF)=F
   - [PRAIRY](AIRYFL-and-PRAIRY)=F
   - [PRLOGD](LOGDFL-and-PRLOGD)=F
-  - [PRPART](PRPART)=F
+  - [PRPART](PRPART-and-WRPART)=F
   - [PRSMAT](PRSMAT)=F
   - [PRT2](PRT2)=T
   - [PRXSEC](PRXSEC)=T
@@ -34,6 +34,6 @@ The default values of the various flags are:
   - [T2TEST](T2TEST)=F
   - [TWOMOL](TWOMOL)=F
   - [WAVEFL](WAVEFL)=F
-  - [WRPART](WRPART)=F
+  - [WRPART](PRPART-and-WRPART)=F
   - [WRSMAT](WRSMAT)=T
   - [WRXSEC](WRXSEC)=F
