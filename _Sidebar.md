@@ -30,6 +30,7 @@
   * [Continuous Integration](./Continuous-Integration)
   * [Coupled states](./Coupled-states)
   * [DEBROGLI](./DEBROGLI)
+  * [DIFCRS](./DIFCRS)
   * [Defaults](./Defaults)
   * [ENERG](./ENERG)
   * [Examples](./Examples)
