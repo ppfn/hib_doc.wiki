@@ -27,11 +27,11 @@ The default values of the various flags are:
   - [PRLOGD](LOGDFL-and-PRLOGD)=F
   - [PRPART](PRPART-and-WRPART)=F
   - [PRSMAT](PRSMAT-and-WRSMAT)=F
-  - [PRT2](PRT2)=T
+  - [PRT2](PRT2-and-T2TEST)=T
   - [PRXSEC](PRXSEC)=T
   - [READPT](READPT)=F
   - [RSFLAG](RSFLAG)=F
-  - [T2TEST](T2TEST)=F
+  - [T2TEST](PRT2-and-T2TEST)=F
   - [TWOMOL](TWOMOL)=F
   - [WAVEFL](WAVEFL)=F
   - [WRPART](PRPART-and-WRPART)=F
