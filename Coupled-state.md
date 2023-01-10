@@ -2,7 +2,7 @@
 
 In the Coupled States approximation [1-5] the diagonal centrifugal matrix of the centrifugal barrier in the [close-coupled](Close-coupled-equations) formulation
 
-$(l^2)_{ii} = \frac{h^2}{2mR^2} l_i (l°i + 1)$, (1)
+$(l^2)_{ii} = \frac{h^2}{2mR^2} l_i (l_i + 1)$, (1)
 
 is replaced by a constant diagonal matrix
 
