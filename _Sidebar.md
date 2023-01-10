@@ -42,6 +42,7 @@
   * [JTOT](./JTOT)
   * [MACHDAT](./MACHDAT)
   * [Memory requirements](./Memory-requirements)
+  * [NOPRIN](./NOPRIN)
   * [Output files](./Output-files)
   * [PARTC](./PARTC)
   * [POT](./POT)
