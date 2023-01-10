@@ -31,6 +31,7 @@
   * [Coupled states](./Coupled-states)
   * [DEBROGLI](./DEBROGLI)
   * [DIFCRS](./DIFCRS)
+  * [DIFFER](./DIFFER)
   * [Defaults](./Defaults)
   * [ENERG](./ENERG)
   * [Examples](./Examples)
