@@ -105,4 +105,4 @@ Once you have decided on the parameters which control the integration and the pa
 
 Unfortunately, since the cpu requirement of any close-coupled calculation goes up as the thirdpower of the number of channels, the choice of the maximum size of the channel basis may involve significant computational effort.
 
- Remember, convergence of integral or differential cross sections to within 1% is usually well within the errors bars of most (if not all) experiments.
+⚠️ Remember, convergence of integral or differential cross sections to within 1% is usually well within the errors bars of most (if not all) experiments.
