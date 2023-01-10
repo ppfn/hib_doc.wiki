@@ -25,7 +25,7 @@ The spacing for the grid of energies is determined as
 ```
 delta_e=(energ2-energ1)/nerg
 ```
-This spacing is then rounded to the nearest 0.01 ${\rm cm}^-1$, so that the final energy becomes
+This spacing is then rounded to the nearest 0.01 $\text{cm}^{-1}$, so that the final energy becomes
 ```
 e_final=e_initial + (nerg-1)*delta_e
 ```
