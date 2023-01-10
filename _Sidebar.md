@@ -62,6 +62,7 @@
   * [MRCRS](./MRCRS)
   * [Memory requirements](./Memory-requirements)
   * [NERG](./NERG)
+  * [NIOUT](./NIOUT)
   * [NOPRIN](./NOPRIN)
   * [Output files](./Output-files)
   * [PARTC](./PARTC)
