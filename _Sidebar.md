@@ -28,7 +28,7 @@
   * [Close coupled equations](./Close-coupled-equations)
   * [Commands](./Commands)
   * [Continuous Integration](./Continuous-Integration)
-  * [Coupled state](./Coupled-state)
+  * [Coupled states](./Coupled-states)
   * [DEBROGLI](./DEBROGLI)
   * [Defaults](./Defaults)
   * [ENERG](./ENERG)
