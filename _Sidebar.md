@@ -39,6 +39,7 @@
   * [Examples](./Examples)
   * [Exit](./Exit)
   * [FLAGHF](./FLAGHF)
+  * [FLAGSU](./FLAGSU)
   * [Files](./Files)
   * [Flags](./Flags)
   * [INDOUT](./INDOUT)
