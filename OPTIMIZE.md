@@ -1,6 +1,6 @@
 The OPTIMIZE command allows the user to determine easily optimal values for the following system independent [parameters](Parameters) which govern the accuracy of the Hibridon code:
 
-[FSTFAC](FSTFAC), [RCUT](RCUT), [RENDAI](RENDAI), [RENDLD](RENDLD), [RINCR](TOLAI-and-RINCR), [RSTART](RSTART), [SPAC](SPAC), [TOLAI](TOLAI-and-RINCR)
+[FSTFAC](FSTFAC), [RCUT](RCUT), [RENDAI](RSTART,-RENDLD,-and-RENDAI), [RENDLD](RSTART,-RENDLD,-and-RENDAI), [RINCR](TOLAI-and-RINCR), [RSTART](RSTART,-RENDLD,-and-RENDAI), [SPAC](SPAC), [TOLAI](TOLAI-and-RINCR)
 
 The command line syntax is
 ```

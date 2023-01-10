@@ -72,6 +72,6 @@ If the variable DR is ≤ 0, then the transformation matrix is printed out just 
 
 ❗nstate cannot exceed 12, it will be truncated if the input value exceeds 12.
 
-⚠️ Fluxes are determined at all values of R lying between [RENDLD](RENDLD) and [RENDAI](RENDAI), with the grid size and spacing controlled by the same parameters which govern the AIRY integration, namely [SPAC](SPAC), [FSTFAC](FSTFAC), [TOLAI](TOLAI-and-RINCR), and [RINCR](TOLAI-and-RINCR).
+⚠️ Fluxes are determined at all values of R lying between [RENDLD](RSTART,-RENDLD,-and-RENDAI) and [RENDAI](RSTART,-RENDLD,-and-RENDAI), with the grid size and spacing controlled by the same parameters which govern the AIRY integration, namely [SPAC](SPAC), [FSTFAC](FSTFAC), [TOLAI](TOLAI-and-RINCR), and [RINCR](TOLAI-and-RINCR).
 
 ⚠️ The determination of collision and photodissociation fluxes should be attempted only if you have a sophisticated understanding of the time-independent quantum description of molecular collisions.
