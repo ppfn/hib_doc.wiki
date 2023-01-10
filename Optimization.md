@@ -6,8 +6,8 @@ In order to carry out scattering calculations on a particular system you must fi
   As the total angular momentum (Jtot) increases, the classical turning point will also increase. As this occurs, the program automatically adjusts [RSTART](RSTART) to remain a constant distance inside the innermost classical turning point.
 
   - The accuracy of the numerical integration
-    -In the LOGD propagation the accuracy is controlled by the parameter [SPAC](SPAC), which sets the step size.
-    -In the AIRY propagation the accuracy is controlled by two parameters:
+    - In the LOGD propagation the accuracy is controlled by the parameter [SPAC](SPAC), which sets the step size.
+    - In the AIRY propagation the accuracy is controlled by two parameters:
       - [TOLAI](TOLAI-and-RINCR), which determines how large can be the maximum of the diagonal and off-diagonal terms which are neglected
       - [RINCR](TOLAI-and-RINCR), which sets the point beyond which the step size is allowed to increase
 
