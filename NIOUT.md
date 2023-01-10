@@ -16,6 +16,6 @@ as, for example,
 ```
 INDOUT,3,indout(1),indout(2),indout(3)
 ```
-If the number of values of indout entered is less than NIOUT, then NIOUT is reset automatically. The string of input values should be terminated with a backslash (\) if other commands follow on the same input line.
+If the number of values of indout entered is less than NIOUT, then NIOUT is reset automatically. The string of input values should be terminated with a backslash (\\) if other commands follow on the same input line.
 
 Click [here](Parameters) for more information on reading in, changing, or saving the values of any parameter.
