@@ -24,7 +24,7 @@ $\sigma_{if} = \frac{\pi}{(2j_i+1)k_i^2} \sum_{\bar{L}, \nu} |\delta_{if} - S_{i
 
 where $k_i$ is the wavevector of the initial state and the sum runs over:
 - all values of the effective orbital angular momentum 
-- all values of the projection quantum number  such that | $\nu$ | .le. min { Ji, Jf }
+- all values of the projection quantum number  such that | $\nu$ | .le. min { $\mathbf{J}_i$, $\mathbf{J}_f$ }
 
 Note that in the CS formulation, the S matrix is indexed in both $\bar{L}$ and $\nu$. Since the S matrix is independent of the sign of $\nu$ , the summation in Eq. (3) can be further restricted to positive, definite values of $\nu$ 
 At present the Hibridon code contains no provision for the determination of differential cross sections with the CS approximation.
