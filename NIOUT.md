@@ -1,9 +1,9 @@
 The parameter NIOUT sets the length of the array [INDOUT](INDOUT) of quantum number(s) (in addition to the array [JOUT](JOUT)) for which
-  - S-matrix elements will be printed out if the flag [WRSMAT](WRSMAT) is set .TRUE.
+  - S-matrix elements will be printed out if the flag [WRSMAT](PRSMAT-and-WRSMAT) is set .TRUE.
   - Integral cross sections will be printed out in response to the command [INTCRS](INTCRS)
   - Partial cross sections will be printed out in response to the command [PARTC](PARTC)
 
-The length of the array INDOUT is given by the absolute value of NIOUT. If [WRSMAT](WRSMAT) is.TRUE., then
+The length of the array INDOUT is given by the absolute value of NIOUT. If [WRSMAT](PRSMAT-and-WRSMAT) is.TRUE., then
 
   - If NIOUT is POSITIVE, then the only S-matrix elements which will be saved are those for which both the initial and final values of the additional quantum numbers correspond to one of the values in the array INDOUT.
   - If NIOUT is NEGATIVE, any column of the S-matrix for which the initial value of the additional quantum number is included in the array INDOUT will be printed.

@@ -1,10 +1,10 @@
 JOUT is an array containing the values of the rotational quantum number for which
-- S-matrix elements will be printed out if the flag [WRSMAT](WRSMAT) is set .TRUE.
+- S-matrix elements will be printed out if the flag [WRSMAT](PRSMAT-and-WRSMAT) is set .TRUE.
 - Integral cross sections will be printed out in response to the command [INTCRS](INTCRS)
 - Partial cross sections will be printed out in response to the command [PARTC](PARTC)
 
 The length of the array JOUT is given by the absolute value of the parameter [NNOUT](NNOUT).
-If [WRSMAT](WRSMAT) is.TRUE., then
+If [WRSMAT](PRSMAT-and-WRSMAT) is.TRUE., then
   - If [NNOUT](NNOUT) is POSITIVE, then the only S-matrix elements which will be saved are those for which both the initial and final rotational quantum numbers correspond to one of the values in the array JOUT.
   - If [NNOUT](NNOUT) is NEGATIVE, any column of the S-matrix for which the initial rotational quantum number is included in the array JOUT will be printed.
 

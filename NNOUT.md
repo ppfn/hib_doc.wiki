@@ -1,5 +1,5 @@
 The parameter NNOUT sets the length of the array [JOUT](JOUT) which contains the values of the rotational quantum number for which
-  - S-matrix elements will be printed out if the flag [WRSMAT](WRSMAT) is set .TRUE.
+  - S-matrix elements will be printed out if the flag [WRSMAT](PRSMAT-and-WRSMAT) is set .TRUE.
   - Integral cross sections will be printed out in response to the command [INTCRS](INTCRS)
   - Partial cross sections will be printed out in response to the command [PARTC](PARTC)
 

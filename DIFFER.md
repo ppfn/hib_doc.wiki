@@ -3,7 +3,7 @@ The command `DIFFER` requests a comparison of two S matrices, or of the moduli o
 differ,{jobnam1},{jobnam2},iprint,ienerg,thresh
 ```
 where
-- {jobnam1},{jobnam2}:  Names of the two S-matrix files to be compared, the first in the file {jobnam1}n.smt and the second in file {jobnam2}n.smt. Here n denotes the value of the parameter ienerg (see below). In order to create these S-matrix files, you must have carried out the prior calculation with the flag [`WRSMAT`](WRSMAT) = .TRUE.
+- {jobnam1},{jobnam2}:  Names of the two S-matrix files to be compared, the first in the file {jobnam1}n.smt and the second in file {jobnam2}n.smt. Here n denotes the value of the parameter ienerg (see below). In order to create these S-matrix files, you must have carried out the prior calculation with the flag [`WRSMAT`](PRSMAT-and-WRSMAT) = .TRUE.
 
 - iprint:  Controls the amount of output, as follows:
   - iprint = 0:  Only the values of the average relative and largest relative differences are printed

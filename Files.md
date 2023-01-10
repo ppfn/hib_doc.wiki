@@ -6,7 +6,7 @@ All files written during a calculation, except the main output file, are designa
 
   - `xsc` for selected integral cross sections (created by the command [PRINTC](PRINTC))
 
-  - `smt` for S matrix elements (created if the flag [WRSMAT](WRSMAT) is set .true. or by the command [OPTIMIZE](OPTIMIZE); a necessary prerequisite to the commands [PRINTS](PRINTS) and [DIFCRS](DIFCRS))
+  - `smt` for S matrix elements (created if the flag [WRSMAT](PRSMAT-and-WRSMAT) is set .true. or by the command [OPTIMIZE](OPTIMIZE); a necessary prerequisite to the commands [PRINTS](PRINTS) and [DIFCRS](DIFCRS))
 
   - `dcs` for differential cross sections (created by the command [DIFCRS](DIFCRS))
 pcs for partial cross sections (created if the flag [WRPART](PRPART-and-WRPART) is set .true.)
