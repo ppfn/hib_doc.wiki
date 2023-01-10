@@ -4,7 +4,7 @@ For a good reference see
 
 D. E. Manolopoulos and M. H. Alexander, J. Chem. Phys. **97**, 2527 (1992); M. H. Alexander, C. Rist, and D. E. Manolopoulos, ibid **97**, 4836 (1992).
 
-For more information examine the potential subroutine for the photodissociation of the $\text{CH}$_3\text{I}$ molecule used in automated testing of Hibridon:
+For more information examine the potential subroutine for the photodissociation of the CH<sub>3</sub>I molecule used in automated testing of Hibridon:
 ```
 tests/ch3i/pot_ch3i.F90
 ```
