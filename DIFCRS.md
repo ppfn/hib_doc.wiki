@@ -1,11 +1,11 @@
 The command DIFCRS allows you to compute from previously determined S-matrix elements the
 - differential cross sections
-- diagonal quadrupole and octupole alignment moments [$A_0^{(2)}$ and $A_0^{(4)}]
-- off-diagonal alignment moment [$A_2^{(2)}$]
+- diagonal quadrupole and octupole alignment moments $A_0^{(2)}$ and $A_0^{(4)}$
+- off-diagonal alignment moment $A_2^{(2)}$
 - m-dependent cross sections
 - steric (oriented) cross sections.
 
-The units of the cross setions are square Angstroms. The moments are dimensionless. The definition of the moments $A_0^{(2)}$ and $A_0^{(4)}$ is given in C. H. Greene and R. N. Zare, J. Chem. Phys. **78**, 6741 (1983). The off-diagonal alignment moment ($A_2^{(2)}$) is defined [here](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/A22plus_short.pdf).
+The units of the cross setions are square Angstroms. The moments are dimensionless. The definition of the moments $A_0^{(2)}$ and $A_0^{(4)}$ is given in C. H. Greene and R. N. Zare, J. Chem. Phys. **78**, 6741 (1983). The off-diagonal alignment moment $A_2^{(2)}$ is defined [here](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/A22plus_short.pdf).
 
 ```
 difcrs,{jobname},j1,in1,j2,in2,ang1,ang2,dang,ienerg,jtotend,ipr,mflag,stflag,$\alpha$,$\beta$
@@ -45,6 +45,7 @@ The default value of {jobname} is the value you have set with the command [JOB](
     - $\alpha, \beta$   parameters which define the mixture of e and f lamda-doublet states in the "heads" or "tails" orientation.
 
 NB: the "heads" state for m-initial negative is defined as:
+
 | heads > = α | jme > - β | jmf >
 
 and for m-initial positive as
