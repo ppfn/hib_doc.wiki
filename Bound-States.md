@@ -2,15 +2,17 @@ In an entirely equivalent manner to the description of molecular collisions, one
 
 $\Psi(\mathbf{R}, \mathbf{r}) = \sum \mathbf{F}(\mathbf{R}) \times \Phi(\mathbf{r})$    (1)
 
-The nth column of the F(R) matrix defines the expansion coefficients for the nth bound state.
-Substitution of expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients F (R), which are identical to the [CC](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/closecoupled.html) description of molecular scattering.
+The nth column of the \mathbf{F}(\mathbf{R}) matrix defines the expansion coefficients for the nth bound state.
+Substitution of expansion (1) into the Schrödinger equation, premultiplication by one of the internal states, and integration over r gives rise to a set of coupled ordinary differential equations for the expansion coefficients \mathbf{F}(\mathbf{R}), which are identical to the [CC](Close-coupled-equations) description of molecular scattering.
 
-The general structure of these coupled second-order differential equations is expressed by the matrix equation
+The general structure of these coupled second-order differential equations is expressed by the matrix equation:
 
-[1 2/ R2 + W(R)] F(R) = 0 .   (2)
-Here 1 designates the identity matrix, R is the interparticle distance, and the matrix W(R) is given by
+$\left[ \mathbf{1} \frac{\partial^2}{\partial R^2} + \mathbf{W}(R) \right] \mathbf{F}(R) = 0$   (2)
 
-W(R) = k2 - l2 - (2 m / h2 ) V(R),   (3)
+Here $\mathbf{1}$ designates the identity matrix, $R$ is the interparticle distance, and the matrix $\mathbf{W}(R)$ is given by
+
+$\mathbf{W}(R) = \mathbf{k}^2 - \mathbf{l}^2 - \frac{2m}{h^2} \mathbf{V}(R)$   (3)
+
 where h designates Planck's constant divided by 2, m is the reduced mass of the collision system and k2 and l2 designate, respectively, the (diagonal) matrices of the wavevector and the relative orbital angular momentum of the collision partners. We have
 
 (k2)ii = (2 m / h2 ) (E - ei) ,   (4)
