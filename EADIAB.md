@@ -18,6 +18,6 @@ INDOUT(i) = sign[IND(i)] x [100 L(i) + | IND(i) | ]
 ```
 The asymptotic energy ordering of the internal states can be determined by running with the flag [BASTST](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/bastst.html) set .TRUE.
 
-⚠️ The adiabatic energies are determined at all values of R lying between [RENDLD](RENDLD) and [RENDAI](RENDAI), with the grid size and spacing controlled by the same parameters which govern the AIRY integration, namely [SPAC](SPAC), [FSTFAC](FSTFAC), [TOLAI](TOLAI), and [RINCR](RINCR).
+⚠️ The adiabatic energies are determined at all values of R lying between [RENDLD](RENDLD) and [RENDAI](RENDAI), with the grid size and spacing controlled by the same parameters which govern the AIRY integration, namely [SPAC](SPAC), [FSTFAC](FSTFAC), [TOLAI](TOLAI-and-RINCR), and [RINCR](TOLAI-and-RINCR).
 
 ⚠️ Highly localized avoided crossings of the adiabatic curves often occur. Use of a fine grid in R is the only way to interpret properly the adiabatic energies in these cases.
