@@ -6,7 +6,7 @@ EADIAB,{jobname}
 where
 - {jobname}:  the jobname under which the wavefunction information from the previous run is stored, as the file {jobname}.wfu
 
-⚠️ In order to create the {jobname}.wfu file, the previous run must have been done with the flags [WAVEFL](WAVEFL) and [AIRYFL](AIRYFL) both set .TRUE.
+⚠️ In order to create the {jobname}.wfu file, the previous run must have been done with the flags [WAVEFL](WAVEFL) and [AIRYFL](AIRYFL-and-PRAIRY) both set .TRUE.
 
 The only adiabatic energies which are written out are those which correlate adiabatically at large R with the internal states of the collision partners whose rotational angular momenta and additional indices are specified in the arrays [JOUT](JOUT) and [INDOUT](INDOUT). Specifically, adiabatic energies are given for each channel for which
 ```

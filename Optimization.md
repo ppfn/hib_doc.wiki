@@ -12,7 +12,7 @@ In order to carry out scattering calculations on a particular system you must fi
       - [RINCR](TOLAI-and-RINCR), which sets the point beyond which the step size is allowed to increase
 
   - The point at which the switch is made from the LOGD to the AIRY propagator. This is set by the parameter [RENDLD](RENDLD).
-As [RSTART](RSTART) increases, at subsequent values of Jtot, the value of [RENDLD](RENDLD) increases accordingly, so that the distance covered by the LOGD propagator remains constant. If, however, you are not using the AIRY propagator ([flag](Flags) [AIRYFL](AIRYFL) = .false.), then the program does not change [RENDLD](RENDLD) at higher values of Jtot.
+As [RSTART](RSTART) increases, at subsequent values of Jtot, the value of [RENDLD](RENDLD) increases accordingly, so that the distance covered by the LOGD propagator remains constant. If, however, you are not using the AIRY propagator ([flag](Flags) [AIRYFL](AIRYFL-and-PRAIRY) = .false.), then the program does not change [RENDLD](RENDLD) at higher values of Jtot.
 
   - The ending point of the integration. This is set by the parameter [RENDAI](RENDAI).
 The number of partial waves needed and the required partial wave increment. This is set by the parameters [JTOT2](JTOT) and [JTOTD]JTOT).
@@ -23,7 +23,7 @@ To set these parameters, use the [OPTIMIZE](OPTIMIZE) [command](Commands) and pr
 
 ## Optimization of RSTART and LODG propagation
 
-First, disable the AIRY propagation by setting [AIRYFL](AIRYFL) = .false.
+First, disable the AIRY propagation by setting [AIRYFL](AIRYFL-and-PRAIRY) = .false.
 In this step you will adjust the two parameters that control the LOGD integration. OPTIMIZE checks for convergence of the square of T matrix elements. The only levels checked are those which are explicity designated in the level lists [JOUT](JOUT) and [INDOUT](INDOUT). ⚠️ Make sure these parameters are set so that you have selected a representative set of levels for your problem. Set the total angular momentum [JTOT1](JTOT) to be small. Set [JTOT2](JTOT) = [JTOT1](JTOT), and [JTOTD](JTOT) = 1.
 
 - First set [RSTART](RSTART) sufficiently small that the integration is starting inside the classically forbidden region. Set [RENDLD](RENDLD) to be roughly 2 bohr outside the innermost classical turning point, which you can estimate using the [command](Commands) [TURN](TURN-and-MINPOT). First optimize the parameter [SPAC](SPAC as follows:
@@ -45,7 +45,7 @@ In this step you will adjust the two parameters that control the LOGD integratio
 ## Optimization of AIRY propagation
 
 Now, you can adjust the parameters that control the AIRY integration.
-Set [AIRYFL](AIRYFL) = .true., [TOLAI](TOLAI-and-RINCR) = 1.0, and [RENDAI](RENDAI) equal to a value at which you expect the coupling potential to be asymptotically weak (for problems with long-range potentials that vary only as R-6, RENDAI should be typically 20 - 30 bohr; the value of the potential at any value of R can be ascertained using the command [TESTPOT](TESTPOT)).
+Set [AIRYFL](AIRYFL-and-PRAIRY) = .true., [TOLAI](TOLAI-and-RINCR) = 1.0, and [RENDAI](RENDAI) equal to a value at which you expect the coupling potential to be asymptotically weak (for problems with long-range potentials that vary only as R-6, RENDAI should be typically 20 - 30 bohr; the value of the potential at any value of R can be ascertained using the command [TESTPOT](TESTPOT)).
 
 - First adjust FSTFAC, which controls the relative size of the AIRY steps to the LOGD steps, as follows:
  ```
@@ -77,7 +77,7 @@ where $N_L$ designates the number of steps in the LOGD propagation and $N_A$ des
 
 The scattering program prints out $(N_L)$ and $N_A$. First decrease [RENDLD](RENDLD), reoptimize the AIRY parameters, as described above, and see if $N_L$ + f * $N_A$ (or the total cpu time) decreases. If so, continue to decrease [RENDLD](RENDLD). Otherwise, increase [RENDLD](RENDLD).
 
-In general, you don't need to search for a precise minimum in the function ($N_L$ + f * $N_A$) since the number of intervals used in the AIRY propagation will vary substantially at different values of Jtot. For systems with small deBroglie wavelengths (high mass, high collision energy) the minimal cpu time will correspond to using the LOGD propagator over only a short range (0.5 -2 Bohr). For systems with large deBroglie wavelengths (collisions involving H2 or He, low collision energy), you will even want to use the LOGD propagator over a longer range. In some cases you may want to use only the LOGD integrator (set [AIRYFL](AIRYFL) = .false.) , or only the AIRY integrator (set [LOGDFL](LOGDFL) = .false.).
+In general, you don't need to search for a precise minimum in the function ($N_L$ + f * $N_A$) since the number of intervals used in the AIRY propagation will vary substantially at different values of Jtot. For systems with small deBroglie wavelengths (high mass, high collision energy) the minimal cpu time will correspond to using the LOGD propagator over only a short range (0.5 -2 Bohr). For systems with large deBroglie wavelengths (collisions involving H2 or He, low collision energy), you will even want to use the LOGD propagator over a longer range. In some cases you may want to use only the LOGD integrator (set [AIRYFL](AIRYFL-and-PRAIRY) = .false.) , or only the AIRY integrator (set [LOGDFL](LOGDFL) = .false.).
 
 
 ## Determination of number of partial waves

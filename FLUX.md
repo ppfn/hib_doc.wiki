@@ -9,7 +9,7 @@ FLUX,{jobnam},IFLUX,{additional variables}
 where
   - {jobname}:  the jobname under which the wavefunction information from the previous calculation is stored, as the file {jobname}.wfu
 
-  ⚠️ In order to create the {jobname}.wfu file, the previous calculation must have been carried out with the flags [WAVEFL](WAVEFL) and [AIRYFL](AIRYFL) both set .TRUE.
+  ⚠️ In order to create the {jobname}.wfu file, the previous calculation must have been carried out with the flags [WAVEFL](WAVEFL) and [AIRYFL](AIRYFL-and-PRAIRY) both set .TRUE.
 
   - `IFLUX` =  
     - 1:  for a determination of the fluxes in the diabatic (asymptotic) basis

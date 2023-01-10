@@ -9,7 +9,7 @@ The Hibridon input driver is not case sensitive, so flags can be entered in eith
 
 The default values of the various flags are:
 
-  - [AIRYFL](AIRYFL)=T 
+  - [AIRYFL](AIRYFL-and-PRAIRY)=T 
   - [BASTST](BASTST)=F
   - [BATCH](BATCH)=F
   - [BOUNDC](BOUNDC)=F
@@ -23,7 +23,7 @@ The default values of the various flags are:
   - [NOPRIN](NOPRIN)=F
   - [NUCROS](NUCROS)=F
   - [PHOTOF](PHOTOF)=F
-  - [PRAIRY](PRAIRY)=F
+  - [PRAIRY](AIRYFL-and-PRAIRY)=F
   - [PRLOGD](PRLOGD)=F
   - [PRPART](PRPART)=F
   - [PRSMAT](PRSMAT)=F
