@@ -78,6 +78,7 @@
   * [PRSMAT and WRSMAT](./PRSMAT-and-WRSMAT)
   * [PRT2 and T2TEST](./PRT2-and-T2TEST)
   * [PRXSEC](./PRXSEC)
+  * [PSI](./PSI)
   * [Parallelism](./Parallelism)
   * [Parameters](./Parameters)
   * [Photodissociation](./Photodissociation)
