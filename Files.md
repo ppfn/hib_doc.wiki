@@ -2,7 +2,7 @@ All files created by the Hibridon package are given lower case names with the fi
 
 All files written during a calculation, except the main output file, are designated {jobname}n.ext, where n denotes the energy at which the calculation has been carried out (n = 1 for first energy, n = 2 for second energy, etc.) and the file extension ext can be
 
-  - `ics` for integral cross sections (created if the flag [WRXSEC](WRXSEC) is set .true. and a necessary prerequisite to the command [PRINTC](PRINTC))
+  - `ics` for integral cross sections (created if the flag [WRXSEC](PRXSEC-and-WRXSEC) is set .true. and a necessary prerequisite to the command [PRINTC](PRINTC))
 
   - `xsc` for selected integral cross sections (created by the command [PRINTC](PRINTC))
 

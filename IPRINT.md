@@ -9,4 +9,4 @@ If the flag NOPRIN is set equal to .true., then IPRINT is automatically set equa
 At present IPRINT effects printing as follows:
 
   - BASIS routines: with the flag [BASTST](BASTST) = .TRUE. and IPRINT = 1, only the number of non-zero coupling matrix elements will be printed. To print out the matrix elements themselves, set IPRINT = 2
-  - Printing of integral cross sections: For [CS](Coupled-States) calculations, if the flag [PRXSEC](PRXSEC) is set .true. integral cross sections will be printed out only for $J_{\rm initial} and/or $J_{\rm final}$ .le. [NUMAX](NUMAX). If IPRINT = 2, then all the cross sections, even those which are not converged with respect to the sum over the CS projection index $\nu$, are printed.
+  - Printing of integral cross sections: For [CS](Coupled-States) calculations, if the flag [PRXSEC](PRXSEC-and-WRXSEC) is set .true. integral cross sections will be printed out only for $J_{\rm initial} and/or $J_{\rm final}$ .le. [NUMAX](NUMAX). If IPRINT = 2, then all the cross sections, even those which are not converged with respect to the sum over the CS projection index $\nu$, are printed.

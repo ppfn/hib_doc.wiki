@@ -7,4 +7,4 @@ Similarly, if you finish a calculation, and wish to extend it to include additio
 - Increase the value of [JTOT2](JTOT)
 - then re-run the job with the original input data, otherwise unchanged
 
-Restarting will work only if either (or both) of the flags [WRPART](WRPART) or [WRXSEC](WRXSEC) were .TRUE. in the input to the first job.
+Restarting will work only if either (or both) of the flags [WRPART](WRPART) or [WRXSEC](PRXSEC-and-WRXSEC) were .TRUE. in the input to the first job.

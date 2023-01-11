@@ -1,6 +1,6 @@
 NUD is the step size for the angular momentum projection in a [Coupled States](Coupled-States) calculation. Scattering calculations are performed at every NUD value of the projection quantum number nu lying between (and including) [NUMIN](NUMIN-and-NUMAX) and [NUMAX](NUMIN-and-NUMAX). For collisions involving a molecule with half-integer spin ([flag](Flags) [FLAGHF](FLAGHF)=.TRUE.) then the total angular momentum and its projection is half-integer (although the parameter NU remains integer but is now equal to the projection minus 1/2). In this case the values of the projection quantum number range from NUMIN+1/2 to NUMAX+1/2 in steps of NUD.
 
-If the [flags](Flags) [WRXSEC](WRXSEC) and/or [PRXSEC](PRXSEC) are .TRUE., then the program accumulates the contribution to the integral cross sections due to all partial waves lying between [JTOT1](JTOT) and [JTOT2](JTOT). If [JTOTD](JTOT)=1, this is done by adding the degeneracy weighted sums of the squares of the T matrix at each partial wave.
+If the [flags](Flags) [WRXSEC](PRXSEC-and-WRXSEC) and/or [PRXSEC](PRXSEC-and-WRXSEC) are .TRUE., then the program accumulates the contribution to the integral cross sections due to all partial waves lying between [JTOT1](JTOT) and [JTOT2](JTOT). If [JTOTD](JTOT)=1, this is done by adding the degeneracy weighted sums of the squares of the T matrix at each partial wave.
 
 In a [CS](Coupled-States) calculation the integral cross sections can be determined in two ways:
 

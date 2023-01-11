@@ -28,7 +28,7 @@ The default values of the various flags are:
   - [PRPART](PRPART-and-WRPART)=F
   - [PRSMAT](PRSMAT-and-WRSMAT)=F
   - [PRT2](PRT2-and-T2TEST)=T
-  - [PRXSEC](PRXSEC)=T
+  - [PRXSEC](PRXSEC-and-WRXSEC)=T
   - [READPT](READPT)=F
   - [RSFLAG](RSFLAG)=F
   - [T2TEST](PRT2-and-T2TEST)=F
@@ -36,4 +36,4 @@ The default values of the various flags are:
   - [WAVEFL](WAVEFL)=F
   - [WRPART](PRPART-and-WRPART)=F
   - [WRSMAT](PRSMAT-and-WRSMAT)=T
-  - [WRXSEC](WRXSEC)=F
+  - [WRXSEC](PRXSEC-and-WRXSEC)=F
