@@ -2,6 +2,7 @@
   * [AIRYFL and PRAIRY](./AIRYFL-and-PRAIRY)
   * [BOUNDC](./BOUNDC)
   * [Basis subroutines](./Basis-subroutines)
+    * [ba13p](./Basis-subroutines---ba13p)
     * [ba1del](./Basis-subroutines---ba1del)
     * [ba1sg](./Basis-subroutines---ba1sg)
     * [ba22p](./Basis-subroutines---ba22p)
