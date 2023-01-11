@@ -96,6 +96,7 @@
   * [TENXSC](./TENXSC)
   * [TESTPOT](./TESTPOT)
   * [TOLAI and RINCR](./TOLAI-and-RINCR)
+  * [TRNPRT](./TRNPRT)
   * [TURN and MINPOT](./TURN-and-MINPOT)
   * [Tests](./Tests)
   * [Units](./Units)
