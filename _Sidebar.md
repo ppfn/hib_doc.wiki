@@ -45,7 +45,7 @@
   * [Files](./Files)
   * [Flags](./Flags)
   * [HYPXSC](./HYPXSC)
-  * [IHOMO](./IHOMO)
+  * [IHOMO and TWOMOL](./IHOMO-and-TWOMOL)
   * [INDOUT](./INDOUT)
   * [INPUT](./INPUT)
   * [INTCRS](./INTCRS)
