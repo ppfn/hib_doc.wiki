@@ -90,6 +90,7 @@
   * [SHOW, SAVE, and READ](./SHOW,-SAVE,-and-READ)
   * [SPAC](./SPAC)
   * [STMIX](./STMIX)
+  * [SYSCONF](./SYSCONF)
   * [SYSDAT](./SYSDAT)
   * [Systems](./Systems)
   * [TOLAI and RINCR](./TOLAI-and-RINCR)
