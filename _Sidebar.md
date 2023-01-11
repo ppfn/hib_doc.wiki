@@ -89,6 +89,7 @@
   * [Run](./Run)
   * [SHOW, SAVE, and READ](./SHOW,-SAVE,-and-READ)
   * [SPAC](./SPAC)
+  * [STMIX](./STMIX)
   * [SYSDAT](./SYSDAT)
   * [Systems](./Systems)
   * [TOLAI and RINCR](./TOLAI-and-RINCR)
