@@ -9,7 +9,7 @@ You will be queried which type of output you wish.
 $V(R,\theta) = V_{00}(R) + \sum_\lambda V_\lambda(R) \times P_\lambda[cos(\theta)]$
 
 where $\lambda$ = 1, 2, ..., $P_\lambda$ is an ordinary Legendre polynomial and the sum extends from LAMMIN(1) to min[LAMMAX(1), 6].
-In the case of a homonuclear molecule ([IHOMO](IHOMO)=.true.), only even terms are included in the sum.
+In the case of a homonuclear molecule ([IHOMO](IHOMO-and-TWOMOL)=.true.), only even terms are included in the sum.
 
 The functions $V_{00}(R)$ and $V_\lambda(R)$ are calculated by the subroutine POT.
 

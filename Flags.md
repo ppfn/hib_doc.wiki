@@ -17,7 +17,7 @@ The default values of the various flags are:
   - [CSFLAG](CSFLAG)=F
   - [FLAGHF](FLAGHF)=F
   - [FLAGSU](FLAGSU)=F
-  - [IHOMO](IHOMO)=T
+  - [IHOMO](IHOMO-and-TWOMOL)=T
   - [IPOS](IPOS)=F
   - [LOGDFL](LOGDFL-and-PRLOGD)=T
   - [NOPRIN](NOPRIN)=F
@@ -32,7 +32,7 @@ The default values of the various flags are:
   - [READPT](READPT)=F
   - [RSFLAG](RSFLAG)=F
   - [T2TEST](PRT2-and-T2TEST)=F
-  - [TWOMOL](TWOMOL)=F
+  - [TWOMOL](IHOMO-and-TWOMOL)=F
   - [WAVEFL](WAVEFL)=F
   - [WRPART](PRPART-and-WRPART)=F
   - [WRSMAT](PRSMAT-and-WRSMAT)=T
