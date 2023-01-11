@@ -1,6 +1,6 @@
 If `PRXSEC` = .TRUE., then integral cross sections will be printed out at the end of the regular output file. Integral cross sections are obtained by summing over all partial cross sections with
 
-[JTOT1](JTOT)  &leq; Jtot  &leq; [JTOT2](JTOT) inclusive.
+[JTOT1](JTOT)  &leq; Jtot  &leq; [JTOT2](JTOT)
 
 If [JTOTD](JTOT) > 1, a trapezoidal interpolation scheme is used to approximate this sum. The columns of the printed matrix of integral cross sections correspond to the initial state and the rows, to the final state.
 
