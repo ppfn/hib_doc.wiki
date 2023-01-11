@@ -94,6 +94,7 @@
   * [SYSDAT](./SYSDAT)
   * [Systems](./Systems)
   * [TENXSC](./TENXSC)
+  * [TESTPOT](./TESTPOT)
   * [TOLAI and RINCR](./TOLAI-and-RINCR)
   * [TURN and MINPOT](./TURN-and-MINPOT)
   * [Tests](./Tests)
