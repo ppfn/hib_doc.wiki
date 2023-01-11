@@ -77,6 +77,7 @@
   * [PRPART and WRPART](./PRPART-and-WRPART)
   * [PRSMAT and WRSMAT](./PRSMAT-and-WRSMAT)
   * [PRT2 and T2TEST](./PRT2-and-T2TEST)
+  * [PRXSEC and WRXSEC](./PRXSEC-and-WRXSEC)
   * [PRXSEC](./PRXSEC)
   * [PSI](./PSI)
   * [Parallelism](./Parallelism)
@@ -101,7 +102,6 @@
   * [Tests](./Tests)
   * [Units](./Units)
   * [WAVEFL](./WAVEFL)
-  * [WRXSEC](./WRXSEC)
   * [Wiki guide](./Wiki-guide)
   * [XMU](./XMU)
 
