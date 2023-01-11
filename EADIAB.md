@@ -16,7 +16,7 @@ and for which the vector element INDOUT(i) corresponds to the quantum number L a
 ```
 INDOUT(i) = sign[IND(i)] x [100 L(i) + | IND(i) | ]
 ```
-The asymptotic energy ordering of the internal states can be determined by running with the flag [BASTST](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/bastst.html) set .TRUE.
+The asymptotic energy ordering of the internal states can be determined by running with the flag [BASTST](BASTST) set .TRUE.
 
 ⚠️ The adiabatic energies are determined at all values of R lying between [RENDLD](RSTART,-RENDLD,-and-RENDAI) and [RENDAI](RSTART,-RENDLD,-and-RENDAI), with the grid size and spacing controlled by the same parameters which govern the AIRY integration, namely [SPAC](SPAC), [FSTFAC](FSTFAC), [TOLAI](TOLAI-and-RINCR), and [RINCR](TOLAI-and-RINCR).
 

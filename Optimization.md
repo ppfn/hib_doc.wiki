@@ -32,7 +32,7 @@ In this step you will adjust the two parameters that control the LOGD integratio
     ```
     where {valmax} is the initial value, typically 0.5 times the deBroglie wavelength (which can be found using the [command](Commands) [DEBROGLI](DEBROGLI)), and {valmin} is typically 0.05*valmax.
 
-- When you have found a reasonable value of [SPAC](SPAC) save the parameters (using the [command](Commands) [SAVE](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/save.html)) and then proceed to adjust the value of [RSTART](RSTART,-RENDLD,-and-RENDAI) as follows:
+- When you have found a reasonable value of [SPAC](SPAC) save the parameters (using the [command](Commands) [SAVE](SHOW,-SAVE,-and-READ)) and then proceed to adjust the value of [RSTART](RSTART,-RENDLD,-and-RENDAI) as follows:
     ```
     OPT,RSTART,{valmax},{valmin},1,-0.25
     ```

@@ -36,7 +36,7 @@ You would execute the command
 hib_xx < runner.com > runner.log &
 ```
 
-Where `hib_xx` is the name of your executable code (see the  [LINKING](linking.html) help file), and the file  `runner.log`  will contain a log of the execution.
+Where `hib_xx` is the name of your executable code, and the file  `runner.log`  will contain a log of the execution.
 
 
 ------------------------------

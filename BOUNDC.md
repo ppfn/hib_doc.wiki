@@ -1,4 +1,4 @@
-The Hibridon code can determine energies and eigenvectors of weakly-bound states as well as scattering and photodissociation cross sections. This involves only a slight change in the [methodology](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/boundstates.html). To determine bound-state energies, set:
+The Hibridon code can determine energies and eigenvectors of weakly-bound states as well as scattering and photodissociation cross sections. This involves only a slight change in the [methodology](Bound-States). To determine bound-state energies, set:
 
 `BOUNDC` = .TRUE.
 
@@ -6,7 +6,7 @@ This will invoke a variational calculation of all bound-state levels using the d
 
 $\chi_m(R) = e^{-\alpha(R-R_m)^2}$
 
-This set of functions is defined by several of the Hibridon input [parameters](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/params.html), as follows:
+This set of functions is defined by several of the Hibridon input [parameters](Parameters), as follows:
 - `R1`: smallest value of *R<sub>m</sub>*
 - `R2`: largest value of *R<sub>m</sub>*
 - `SPAC`: spacing between successive values of *R<sub>m</sub>*
@@ -22,7 +22,7 @@ Reasonable starting values for these parameters are (see the file [bound_paramet
   - `DR`: 0.1
 
 If the flag `CSFLAG` is .TRUE., then a bound-state calculation will be carried out within the centrifugal decoupling approximation including only channels for which the projection of the total angular momentum along `R` is equal to
-- [`NUMIN`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/numin.html), (if [`FLAGHF`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/flaghf.html) = .FALSE.)
-- [`NUMIN`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/numin.html)+0.5, (if [`FLAGHF`](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/flaghf.html) = .TRUE.)
+- [`NUMIN`](NUMIN), (if [`FLAGHF`](FLAGHF) = .FALSE.)
+- [`NUMIN`](NUMIN)+0.5, (if [`FLAGHF`](FLAGHF) = .TRUE.)
 
 If `BOUNDC` = .FALSE. (the default), then a scattering or photodissociation calculation is performed.
