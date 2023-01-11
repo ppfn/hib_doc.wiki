@@ -17,6 +17,7 @@
     * [bapi](./Basis-subroutines---bapi)
     * [bas13p](./Basis-subroutines---bas13p)
     * [basgpi](./Basis-subroutines---basgpi)
+    * [basgpi1](./Basis-subroutines---basgpi1)
     * [bastp](./Basis-subroutines---bastp)
     * [bastp1](./Basis-subroutines---bastp1)
     * [bastpln](./Basis-subroutines---bastpln)
