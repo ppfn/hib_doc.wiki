@@ -30,6 +30,7 @@
     * [basphtp](./Basis-subroutines---basphtp)
     * [bastp](./Basis-subroutines---bastp)
     * [bastp1](./Basis-subroutines---bastp1)
+    * [bastp1sg](./Basis-subroutines---bastp1sg)
     * [bastpln](./Basis-subroutines---bastpln)
   * [Batch mode and background execution](./Batch-mode-and-background-execution)
   * [Bound States](./Bound-States)
