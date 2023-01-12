@@ -3,6 +3,7 @@
   * [BOUNDC](./BOUNDC)
   * [Basis subroutines](./Basis-subroutines)
     * [ba13p](./Basis-subroutines---ba13p)
+    * [ba1d3p](./Basis-subroutines---ba1d3p)
     * [ba1del](./Basis-subroutines---ba1del)
     * [ba1sg](./Basis-subroutines---ba1sg)
     * [ba1sg1sg](./Basis-subroutines---ba1sg1sg)
