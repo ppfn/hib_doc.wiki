@@ -5,6 +5,7 @@
     * [ba13p](./Basis-subroutines---ba13p)
     * [ba1del](./Basis-subroutines---ba1del)
     * [ba1sg](./Basis-subroutines---ba1sg)
+    * [ba1sg1sg](./Basis-subroutines---ba1sg1sg)
     * [ba22p](./Basis-subroutines---ba22p)
     * [ba2del](./Basis-subroutines---ba2del)
     * [ba2mol](./Basis-subroutines---ba2mol)
