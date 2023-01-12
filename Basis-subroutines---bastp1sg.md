@@ -58,7 +58,7 @@ If group i is to be included in the channel basis, 2i should be added to IOP. He
 
 - DROT: rotational constant of diatomic molecule
   ```
- E(jkj2) = BROT j (j + 1) + (CROT - BROT) k<sup>2</sup> + DROT j<sub>2</sub> (j<sub>2</sub> + 1)
+   E(jkj2) = BROT j (j + 1) + (CROT - BROT) k<sup>2</sup> + DROT j<sub>2</sub> (j<sub>2</sub> + 1)
   ```
 - DELTA: inversion splitting (assumed to be the same for all rotational levels). This energy is added to - inversion levels (groups 1 and 3).
 
