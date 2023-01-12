@@ -43,7 +43,7 @@ where $s$ is the symmetry index (+1 or −1). In this basis, the asymmetric top 
 
 The expansion coefficients are stored in the array c as:
 
-- $c(k=0)$, $c(k=2)$, ... c(k=j), for even $k$
-- $c(k=1)$, $c(k=3)$, ... c(k=j), for odd $k$
+- $c(k=0)$, $c(k=2)$, ... $c(k=j)$, for even $k$
+- $c(k=1)$, $c(k=3)$, ... $c(k=j)$, for odd $k$
 
 By setting [BASTST](BASTST)=.TRUE., you can output the values of $j$, $s$, the values of the prolate and oblate projection quantum numbers [ $k_p$ and $k_o$], and the internal energies, as well as the expansion coefficients.
