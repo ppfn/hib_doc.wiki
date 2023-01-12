@@ -11,6 +11,7 @@
     * [ba2del](./Basis-subroutines---ba2del)
     * [ba2mol](./Basis-subroutines---ba2mol)
     * [ba2pi](./Basis-subroutines---ba2pi)
+    * [ba2pilsg](./Basis-subroutines---ba2pilsg)
     * [ba2sg](./Basis-subroutines---ba2sg)
     * [ba2sg1sg](./Basis-subroutines---ba2sg1sg)
     * [ba3p2s](./Basis-subroutines---ba3p2s)
