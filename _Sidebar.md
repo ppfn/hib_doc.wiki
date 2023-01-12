@@ -10,6 +10,7 @@
     * [ba2mol](./Basis-subroutines---ba2mol)
     * [ba2pi](./Basis-subroutines---ba2pi)
     * [ba2sg](./Basis-subroutines---ba2sg)
+    * [ba3sg1sg](./Basis-subroutines---ba3sg1sg)
     * [baastp](./Basis-subroutines---baastp)
     * [baastp2](./Basis-subroutines---baastp2)
     * [baastp3](./Basis-subroutines---baastp3)
