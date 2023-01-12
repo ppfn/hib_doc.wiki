@@ -7,7 +7,7 @@
 >
 > Basis subroutine:  hiba30_astp3.F90
 >
-> efs. T. R. Phillips, S. Maluendes, and S. Green, J. Chem. Phys. **102**, 6024 (1995); P. Valiron et al., J. Chem. Phys. **129**, 134306 (2008).
+> Refs. T. R. Phillips, S. Maluendes, and S. Green, J. Chem. Phys. **102**, 6024 (1995); P. Valiron et al., J. Chem. Phys. **129**, 134306 (2008).
 
 This basis subroutine pertains to collisions of an asymmetric top molecule of $C_{2v}$ or $C_s$ symmetry with a closed-shell diatomic molecule. 
 For a $C_{2v}$ molecule, the body-frame z axis is taken to lie along the $C_{2}$ axis,, following Green's convention.
