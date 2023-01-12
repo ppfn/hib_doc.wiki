@@ -11,6 +11,7 @@
     * [ba2pi](./Basis-subroutines---ba2pi)
     * [ba2sg](./Basis-subroutines---ba2sg)
     * [baastp](./Basis-subroutines---baastp)
+    * [baastp2](./Basis-subroutines---baastp2)
     * [baastp3](./Basis-subroutines---baastp3)
     * [bach2x](./Basis-subroutines---bach2x)
     * [bah2p](./Basis-subroutines---bah2p)
