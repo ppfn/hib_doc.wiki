@@ -64,6 +64,7 @@
   * [INTCRS](./INTCRS)
   * [IPOS](./IPOS)
   * [IPRINT](./IPRINT)
+  * [Installation](./Installation)
   * [JLPAR](./JLPAR)
   * [JOUT](./JOUT)
   * [JTOT](./JTOT)
