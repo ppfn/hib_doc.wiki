@@ -87,13 +87,40 @@ Ref:  C. Rist, M. H. Alexander, and P. Valiron, J. Chem. Phys.  98 , 4662 (1993)
 ### [13. Collisions of an atom in a  <sup>2</sup>P state and an atom in a <sup>2</sup>S electronic state - ba22p](Basis-subroutines---ba22p)
 Ref:  M. H. Alexander, B. Pouilly, and T. Duhoo, J. Chem. Phys.  99 , 1752 (1993).
 
-
 ### [14. An atom in a  <sup>2</sup>P electronic state and a homonuclear diatomic - bah2p](Basis-subroutines---bah2p)
 Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
 
 
 ### [16. An atom in a <sup>3</sup>P electronic state and a homonuclear diatomic - bah3p](Basis-subroutines---bah3p)
 Ref:  M.-L. Dubernet and J. M. Hutson, J. Chem. Phys.  101, 1939 (1994).
+
+### [17. Collisions between a  <sup>2</sup>&Delta; Molecule and a Spherical Atom](Basis-subroutines---ba2del)
+
+### [18. Collisions between of an atom with a symmetric top, with no inversion doubling](Basis-subroutines---bastp1)
+
+### [19. Collisional mixing of <sup>2</sup>&Pi; and <sup>2</sup>&Sigma; states of a diatomic molecule induced by a spherical atom (no spectroscopic perturbations](Basis-subroutines---basgpi1)
+
+### [20. Collisions between a <sup>2</sup>&Pi; molecule and a <sup>1</sup>&Sigma; molecule](Basis-subroutines---ba2pi1sg)
+
+### [21. Collision of a symmetric top with a linear molecule in a <sup>1</sup>&Sigma; state, using coupled representation of the PES](Basis-subroutines---bastp1sg)
+
+### [22. Collisions involving the <sup>1</sup>D and <sup>3</sup>P states of an atom with electron configuration p<sup>2</sup> or p<sup>4</sup> with a structureless atom](Basis-subroutines---ba1d3p)
+
+### [23. Collisions of a <sup>3</sup>P atom  with a <sup>4</sup>p electron configuration in a <sup>2</sup>S state](Basis-subroutines---ba3p2s)
+
+### [24. Collision of a spherical top molecule with an atom ](Basis-subroutines---basphtp)
+
+### [25. Collisions of two unlike a closed-shell (<sup>1</sup>&Sigma;) diatomic molecule](Basis-subroutines---ba1sg1sg)
+
+### [26. Collisions of a <sup>2</sup>&Sigma; diatomic molecule with a closed-shell (<sup>1</sup>&Sigma;) diatomic molecule](Basis-subroutines---ba2sg1sg)
+
+### [27. Collisions of an atom with an asymmetric top](Basis-subroutines---baastp1)
+
+### [28. Collision of a <sup>3</sup>&Sigma; diatomic molecule with a closed-shell (<sup>1</sup>&Sigma;) diatomic molecule](Basis-subroutines---ba3sg1sg)
+
+### [29. Collision of an atom with an asymmetric top](Basis-subroutines---baastp2)
+
+### [30. Collisions of an asymmetric top with a closed-shell linear molecule](Basis-subroutines---baastp3)
 
 
 ### [99. User-defined basis routine - bausr](Basis-subroutines---bausr)
