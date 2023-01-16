@@ -8,7 +8,6 @@
     * [ba1sg](./Basis-subroutines---ba1sg)
     * [ba1sg1sg](./Basis-subroutines---ba1sg1sg)
     * [ba22p](./Basis-subroutines---ba22p)
-    * [ba2del](./Basis-subroutines---ba2del)
     * [ba2mol](./Basis-subroutines---ba2mol)
     * [ba2pi](./Basis-subroutines---ba2pi)
     * [ba2pilsg](./Basis-subroutines---ba2pilsg)
