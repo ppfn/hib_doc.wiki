@@ -1,10 +1,24 @@
 The command PSI allows you to determine the scattering wavefunction from data stored during a previous calculation. Specifically this command will determine and write out one column of the F(R) matrix defined in the help file which describes the [close coupling](https://www2.chem.umd.edu/groups/alexander/hibridon/hib43/closecoupled.html) method.
 The command line syntax is line is
 ```
-PSI,{jobname},,INITIAL-J,INITIAL-L,INITIAL-IND
+PSI,{jobname},IFLUX,<args>
 ```
 where
 - {jobname}:  the jobname under which the wavefunction information from the previous calculation is stored, as the file {jobname}.wfu   In order to create the {jobname}.wfu file, the previous calculation must have been carried out with the flags [WAVEFL](WAVEFL) and [AIRYFL](AIRYFL) both set .true.
+
+- IFLUX: integer should be in the range [-3, 4]
+
+| IFLUX | <args>                                                   |                                         |
+| ----: | -------------------------------------------------------- | --------------------------------------- |
+|    -3 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|    -2 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|    -1 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|     0 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|     1 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|     2 | IPRINT, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND |                                         |
+|     3 | ny, ymin, dy, IPRINT, thresh, factr                      |                                         |
+|     4 | rout, thresh, factr, INITIAL-J, INITIAL-L, INITIAL-IND   | print out transformation matrix at rout |
+
 
 - INITIAL-J:  the rotational angular momentum of the incoming channel
 
