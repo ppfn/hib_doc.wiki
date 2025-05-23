@@ -1,4 +1,4 @@
-The command HYPXSC allows you to calculate hyperfine-resolved integral cross These integral cross sections are printed in the terminal output and outputted to the file {jobname}n.hfx, where n is the cardinal value of the energy (see below). The hyperfine-resolved cross sections are tabulated in columns as
+The command HYPXSC allows you to calculate hyperfine-resolved integral cross sections. These integral cross sections are printed in the terminal output and outputted to the file {jobname}n.hfx, where n is the cardinal value of the energy (see below). The hyperfine-resolved cross sections are tabulated in columns as
 ```
 E ji ISi Fi jf ISf Ff sigma
 ```
@@ -14,7 +14,11 @@ where
   ❗Note that for full close-coupling calculations it is necessary to carry out calculations for both values of the parity (this is ensured by setting [JLPAR](JLPAR) = 0.
 If no value of {jobnam}has been set, the default value of {jobname} is Job
 
-  - ienerg:  The cardinal value of the energy for which the integral cross sections are to be computed. i. e. if ienerg = 2, then the second energy S matrix file {jobname}2.smt or second energy integral cross section file {jobname}2.ics are used. The default value of inerg is 1 nucspin: The value denoting the total nuclear spin I of the diatomic, nucspin=2*I (0 for I=0, 1 for I=1/2, 2 for I=1 etc)
+  - ienerg:  The cardinal value of the energy for which the integral cross sections are to be computed. i. e. if ienerg = 2, then the second energy S matrix file {jobname}2.smt or second energy integral cross section file {jobname}2.ics are used. The default value of inerg is 1
+
+  - nucspin: nuclear spin of the diatomic.
+      - if `nucspin` < 100, denotes the total nuclear spin I of the diatomic, nucspin=2*I (0 for I=0, 1 for I=1/2, 2 for I=1 etc)
+      - if `nucspin` >= 100, `nucspin` encodes the 2 nuclear spins $n_1$ and $n_2$ of the diatomic in form $n_1 \times 100 + n_2$
 
   - j1min: Minimum value of the rotational angular momentum for which hyperfine cross sections will be calculated.
 
